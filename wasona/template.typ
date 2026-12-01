@@ -57,7 +57,7 @@
   #set par(
     // first-line-indent: (amount: 1em, all: true),
     spacing: 2em,
-    // justify: true,
+    justify: true,
     leading: 1em,
   )
   #set std.list(indent: 1em, marker: (
