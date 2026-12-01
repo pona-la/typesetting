@@ -1,6 +1,7 @@
 #let list(items) = {
   block(
     // breakable: false,
+    spacing: 1em,
     stroke: (
       left: (
         paint: luma(70),
