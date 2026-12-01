@@ -17,7 +17,7 @@
       ..items.map(item => {
         box(
           width: 100%,
-          inset: (x: 12pt, y: 6pt),
+          inset: (x: 12pt, y: 7pt),
           outset: (x: -0.5pt, y: 0pt),
         )[
           #set text(
