@@ -35,6 +35,7 @@ There's a lot to do! If you would like help with anything below, feel free to su
 - Once visuals/content are locked, can handle typesetting things like rivers, widows/orphans.
 - Add Kemeka, Linku(? or new semantic dict??), some reading materials (pick some)
 - Figure out printing/publishing
+- sitelen sinpin kule o ala xd
 
 Wasona is licensed under CC-BY-SA.
 Main repository containing the website and original markdown files: https://github.com/wasona/wasona
