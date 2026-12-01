@@ -63,7 +63,7 @@
     // font: "Libertinus Serif",
     // font: "Marauder* Caption",
     weight: 550,
-    font: "Source Serif 4",
+    // font: "Source Serif 4",
     top-edge: "cap-height",
   )
   #show heading.where(level: 1): it => {
@@ -79,6 +79,11 @@
     v(5mm)
     // it.body
     // line(length: 100%)
+  }
+  #show heading: it => if it.level >= 2 {
+    block(below: 0.9em, sticky: true, it)
+  } else {
+    it
   }
 
   #show strong: set text(weight: 320)
