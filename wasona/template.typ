@@ -76,6 +76,7 @@
   #show heading.where(level: 1): it => {
     set align(center)
     set text(size: 1.2em)
+    set par(leading: 1.2em)
     v(15mm)
     underline(
       extent: 10pt,
