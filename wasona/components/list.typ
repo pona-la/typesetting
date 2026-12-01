@@ -13,11 +13,11 @@
     grid(
       columns: 1,
       rows: auto,
-      fill: (x, y) => if calc.even(x + y) { luma(245) } else { white },
+      // fill: (x, y) => if calc.even(x + y) { luma(245) } else { white },
       ..items.map(item => {
         box(
           width: 100%,
-          inset: (x: 10pt, y: 7pt),
+          inset: (x: 12pt, y: 6pt),
           outset: (x: -0.5pt, y: 0pt),
         )[
           #set text(

@@ -7,7 +7,7 @@
     align: (left, left),
 
     text(
-      size: 1.8em,
+      size: 2em,
       font: "nasin-nanpa",
     )[#sp],
 
