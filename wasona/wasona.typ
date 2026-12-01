@@ -64,4 +64,31 @@
 #include "en/basics-3/29-song.typ"
 #pagebreak()
 
+#include "en/more/00-01-other-courses.typ"
+#pagebreak()
+#include "en/more/01-01-sound-variation.typ"
+#pagebreak()
+#include "en/more/02-01-fonts.typ"
+#pagebreak()
+#include "en/more/02-02-sitelen-sitelen.typ"
+#pagebreak()
+#include "en/more/06-01-li-and-is.typ"
+#pagebreak()
+#include "en/more/07-01-make-a-name.typ"
+#pagebreak()
+#include "en/more/07-02-simpler-cartouches.typ"
+#pagebreak()
+#include "en/more/08-01-languages-countries.typ"
+#pagebreak()
+#include "en/more/08-02-named-verbs.typ"
+#pagebreak()
+#include "en/more/09-01-more-preverbs.typ"
+#pagebreak()
+#include "en/more/17-01-doing.typ"
+#pagebreak()
+#include "en/more/25-01-large-numbers.typ"
+#pagebreak()
+#include "en/more/28-02-uncommon-words.typ"
+#pagebreak()
+
 #include "en/solutions.typ"

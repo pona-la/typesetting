@@ -6,6 +6,7 @@
 #import "components/solutions.typ": *
 #import "components/hrule.typ": *
 #import "components/bubble.typ": *
+#import "components/more.typ": *
 
 #let template(doc) = [
   #set document(
