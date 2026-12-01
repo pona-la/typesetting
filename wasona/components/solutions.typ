@@ -19,6 +19,7 @@
         [
           === #exercise_title
 
+          #set par(leading: 0.65em)
           #grid(columns: columns * (1fr,), gutter: 0.65em, ..for (num, task) in exercise
               .at("tasks")
               .enumerate(start: 1) {
