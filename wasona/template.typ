@@ -19,7 +19,7 @@
   )
 
   #set par(
-    justify: true,
+    // justify: true,
     justification-limits: (tracking: (min: -0.01em, max: 0.02em)),
   )
 
@@ -34,22 +34,27 @@
   #set text(
     // font: "Noto Sans",
     // font: "Besley",
-    font: "Marauder* Text",
-    size: 1em,
+    // font: "Marauder* Text",
+    // font: "Cormorant Garamond",
+    font: ("Source Serif 4", "nasin-nanpa"),
+    weight: 370,
+    size: 0.95em,
     // This is the cap-height of teX Gyre Schola, and prevents sitelen pona embeds from messing with the line height
     // It should be checked and changed when the font changes
     top-edge: 0.72em,
   )
   #set par(
     // first-line-indent: 1em,
-    spacing: 1.6em,
-    justify: true,
+    spacing: 1.8em,
+    // justify: true,
     leading: 0.9em,
   )
   #show heading: set text(
     // font: "TeX Gyre Heros",
     // font: "Libertinus Serif",
-    font: "Marauder* Caption",
+    // font: "Marauder* Caption",
+    weight: 550,
+    font: "Source Serif 4",
     top-edge: "cap-height",
   )
   #show heading.where(level: 1): it => {
@@ -66,6 +71,8 @@
     // it.body
     // line(length: 100%)
   }
+
+  #show strong: set text(weight: 320)
 
   // Website-style links:
   // #show link: set text(
@@ -95,7 +102,7 @@
   if type == content {
     return text(font: "nasin-nanpa", lasina)
   } else {
-    return lasina
+    return text(font: "nasin-nanpa", lasina)
   }
 }
 
@@ -165,7 +172,7 @@
 
 // For different types of exercises
 // Todo add sentence
-#let exercise_titles = ("vocab": "Vocab", "revise": "Revise")
+#let exercise_titles = ("vocab": "Vocab", "revise": "Review")
 #let exercise_prompts = ("vocab": "Which of these means...", "revise": "Translate the sentence")
 
 // Render end-of-chapter exercises
@@ -178,7 +185,7 @@
     let exercise_prompt = exercise_prompts.at(exercise.type)
 
     [
-      #set par(spacing: 0.65em)
+      #set par(spacing: 0.8em)
       == #exercise_title
       *#exercise_prompt*
 
