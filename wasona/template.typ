@@ -58,6 +58,11 @@
     // justify: true,
     leading: 0.9em,
   )
+  #set std.list(indent: 1em, marker: (
+    box(height: 0.65em, align(horizon, move(dy: 0.15em, text(size: 1.5em)[•]))),
+    [‣],
+    [–],
+  ))
   #show heading: set text(
     // font: "TeX Gyre Heros",
     // font: "Libertinus Serif",
