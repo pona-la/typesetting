@@ -4,7 +4,14 @@
   let glyphs = if sp == none or sp == "" { ucsur(sl) } else { sp }
   let latin = if shown == none { sl } else { shown }
   [
-    #text(size: 1.6em, font: "nasin-nanpa")[#glyphs]
+    #box(width: 100%)[
+      #set par(leading: 0.3em)
+      #text(
+        size: 1.4em,
+        font: "nasin-nanpa",
+        top-edge: "bounds",
+      )[#glyphs]
+    ]
     #linebreak()
     #text[#emph[#latin]]
     #linebreak()

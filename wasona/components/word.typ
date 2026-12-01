@@ -10,9 +10,12 @@
     align: (left, left),
 
     text(
-      size: 2em,
+      size: 1.8em,
       font: "nasin-nanpa",
-    )[#glyphs],
+    )[
+      #set par(leading: 0.3em)
+      #glyphs
+    ],
 
     block[
       #text[#emph[#latin]]

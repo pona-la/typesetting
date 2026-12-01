@@ -46,18 +46,19 @@
     // font: "Marauder* Text",
     // font: "Cormorant Garamond",
     // font: ("Source Serif 4", "nasin-nanpa"),
-    font: ("Libre Baskerville", "nasin-nanpa"),
+    // font: ("Libre Baskerville", "nasin-nanpa"),
+    font: ("Alegreya", "nasin-nanpa"),
     weight: 250,
-    size: 0.9em,
+    size: 1em,
     // This is the cap-height of teX Gyre Schola, and prevents sitelen pona embeds from messing with the line height
     // It should be checked and changed when the font changes
     top-edge: 0.72em,
   )
   #set par(
     // first-line-indent: (amount: 1em, all: true),
-    spacing: 2em,
+    spacing: 1.5em,
     justify: true,
-    leading: 1em,
+    leading: 0.7em,
   )
   #set std.list(indent: 1em, marker: (
     box(height: 0.5em, align(horizon, move(dy: 0.15em, text(size: 1.2em)[•]))),
