@@ -1,5 +1,8 @@
-#let word(sp, sl, m) = {
-  if sp == "" { sp = encode(sl) }
+#import "ucsur.typ": ucsur
+
+#let word(sl, m: none, sp: none, shown: none) = {
+  let glyphs = if sp == none or sp == "" { ucsur(sl) } else { sp }
+  let latin = if shown == none { sl } else { shown }
   grid(
     columns: (auto, 1fr),
     rows: auto,
@@ -9,12 +12,12 @@
     text(
       size: 2em,
       font: "nasin-nanpa",
-    )[#sp],
+    )[#glyphs],
 
     block[
-      #text[#emph[#sl]]
+      #text[#emph[#latin]]
       #linebreak()
-      #text(m)
+      #text(if m == none { [] } else { m })
     ],
   )
 }

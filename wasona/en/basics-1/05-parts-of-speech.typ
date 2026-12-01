@@ -17,28 +17,12 @@ adjective, it can become #emph[any of the three]! Among the words we\'ve already
 learned, let\'s look at some examples:
 
 #list((
-  word("󱤮", "lukin", "N: eye; V: to see"),
-  word("󱤶", "moku", "N: food; V: to consume, to eat"),
-  word(
-    "󱥡",
-    "sona",
-    "N: knowledge, wisdom; V: to know; Adj: knowledgeable, wise",
-  ),
-  word(
-    "󱥣",
-    "suli",
-    "N: size; V: to make bigger, to emphasize; Adj: big, important",
-  ),
-  word(
-    "󱥔",
-    "pona",
-    "N: goodness; V: to make better, to improve; Adj: good, pleasant",
-  ),
-  word(
-    "󱥴",
-    "waso",
-    "N: bird; V: to make into a bird; Adj: of a bird, bird-like",
-  ),
+  word("lukin", m: "N: eye; V: to see"),
+  word("moku", m: "N: food; V: to consume, to eat"),
+  word("sona", m: "N: knowledge, wisdom; V: to know; Adj: knowledgeable, wise"),
+  word("suli", m: "N: size; V: to make bigger, to emphasize; Adj: big, important"),
+  word("pona", m: "N: goodness; V: to make better, to improve; Adj: good, pleasant"),
+  word("waso", m: "N: bird; V: to make into a bird; Adj: of a bird, bird-like"),
 ))
 
 I\'ve only listed #emph[some] words we\'ve learned so far -- just enough to see
@@ -66,21 +50,9 @@ or an adjective. It becomes a coherent whole!
 Let\'s practice using these words as nouns, verbs, and adjectives:
 
 #list((
-  sentence(
-    "󱤮󱤧󱥔󱤉󱥡",
-    "lukin li pona e sona.",
-    "Eyes improve knowledge.",
-  ),
-  sentence(
-    "󱤶󱤧󱥣󱤉󱥑",
-    "moku li suli e pipi.",
-    "Food makes the bugs grow bigger.",
-  ),
-  sentence(
-    "󱤶󱤧󱥵󱤉󱥢󱤨",
-    "moku li wawa e soweli lili.",
-    "Food strengthens the small animal.",
-  ),
+  sentence("lukin li pona e sona.", m: "Eyes improve knowledge."),
+  sentence("moku li suli e pipi.", m: "Food makes the bugs grow bigger."),
+  sentence("moku li wawa e soweli lili.", m: "Food strengthens the small animal."),
 ))
 
 == Word order matters!
@@ -88,13 +60,9 @@ Since any noun can be an adjective, and any adjective can be a noun, word order
 really matters! Notice how these two phrases mean different things:
 
 #list((
-  word("󱥢󱥣", "soweli suli", "big animal"),
-  word("󱥣󱥢", "suli soweli", "the size of an animal"),
-  sentence(
-    "󱥢󱥣󱤧󱥡󱤉󱥣󱥢",
-    "soweli suli li sona e suli soweli.",
-    "The big animal knows the size of an animal.",
-  ),
+  word("soweli suli", m: "big animal"),
+  word("suli soweli", m: "the size of an animal"),
+  sentence("soweli suli li sona e suli soweli.", m: "The big animal knows the size of an animal."),
 ))
 
 == li and e matter, too!
@@ -104,24 +72,12 @@ finally see how important they are. Thanks to them, we can distinguish these
 three very different sentences:
 
 #list((
-  word("󱥢󱥡", "soweli sona", "wise animal"),
-  word("󱥡󱥔", "sona pona", "good knowledge; to know well"),
-  word("󱥔󱥴", "pona waso", "goodness of the bird"),
-  sentence(
-    "󱥢󱥡󱤧󱥔󱤉󱥴",
-    "soweli sona li pona e waso.",
-    "The wise animal helps the bird.",
-  ),
-  sentence(
-    "󱥢󱤧󱥡󱥔󱤉󱥴",
-    "soweli li sona pona e waso.",
-    "The animal knows the bird well.",
-  ),
-  sentence(
-    "󱥢󱤧󱥡󱤉󱥔󱥴",
-    "soweli li sona e pona waso.",
-    "The animal knows how good the bird is.",
-  ),
+  word("soweli sona", m: "wise animal"),
+  word("sona pona", m: "good knowledge; to know well"),
+  word("pona waso", m: "goodness of the bird"),
+  sentence("soweli sona li pona e waso.", m: "The wise animal helps the bird."),
+  sentence("soweli li sona pona e waso.", m: "The animal knows the bird well."),
+  sentence("soweli li sona e pona waso.", m: "The animal knows how good the bird is."),
 ))
 
 If you are ever confused about how to read or write a sentence, start by asking:

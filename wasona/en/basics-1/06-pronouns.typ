@@ -8,12 +8,12 @@ You're probably tired of long sentences and parts-of-speech shenanigans. Let's
 take it down a notch, by pointing at things:
 
 #list((
-  word("󱥁", "ni", "this, that"),
-  sentence("󱥁󱤧󱥢", "ni li soweli.", "This is an animal."),
-  sentence("󱥁󱤧󱤗", "ni li kasi.", "This is a plant."),
-  sentence("󱥁󱤧󱤶󱥦", "ni li moku suwi.", "This is sweet food."),
-  sentence("󱥁󱤧󱥣", "ni li suli.", "This is important."),
-  sentence("󱥁󱤧󱥔󱥵", "ni li pona wawa.", "This is amazingly good."),
+  word("ni", m: "this, that"),
+  sentence("ni li soweli.", m: "This is an animal."),
+  sentence("ni li kasi.", m: "This is a plant."),
+  sentence("ni li moku suwi.", m: "This is sweet food."),
+  sentence("ni li suli.", m: "This is important."),
+  sentence("ni li pona wawa.", m: "This is amazingly good."),
 ))
 
 These are our first _sentences without an object_, and so there is no #strong[󱤉
@@ -28,25 +28,21 @@ when filling the role of the verb in the sentence, words automatically include
 Now that we've looked at one pronoun, let's get some more:
 
 #list((
-  word("󱤴", "mi", "I, we; my, our"),
-  word("󱥞", "sina", "you; your"),
-  word("󱥆", "ona", "she, he, it, they; her, his, its, their"),
+  word("mi", m: "I, we; my, our"),
+  word("sina", m: "you; your"),
+  word("ona", m: "she, he, it, they; her, his, its, their"),
 ))
 
 Let's practice using #strong[󱤴 mi], #strong[󱥞 sina], #strong[󱥆 ona], and
 #strong[󱥁 ni] in sentences:
 
 #list((
-  sentence("󱤗󱥁󱤧󱥣", "kasi ni li suli.", "This plant is big."),
-  sentence("󱥡󱥞󱤧󱥵", "sona sina li wawa.", "Your knowledge is amazing."),
-  sentence("󱥑󱥁󱤧󱥑󱤴", "pipi ni li pipi mi.", "This bug is my bug."),
-  sentence("󱥴󱥞󱤧󱤮󱤉󱤴", "waso sina li lukin e mi.", "Your bird sees me."),
-  sentence("󱥴󱤧󱤶󱤉󱥑󱥁", "waso li moku e pipi ni.", "The bird eats this bug."),
-  sentence(
-    "󱥢󱤴󱤧󱤶󱤉󱤗󱥆",
-    "soweli mi li moku e kasi ona.",
-    "My animal eats its plant.",
-  ),
+  sentence("kasi ni li suli.", m: "This plant is big."),
+  sentence("sona sina li wawa.", m: "Your knowledge is amazing."),
+  sentence("pipi ni li pipi mi.", m: "This bug is my bug."),
+  sentence("waso sina li lukin e mi.", m: "Your bird sees me."),
+  sentence("waso li moku e pipi ni.", m: "The bird eats this bug."),
+  sentence("soweli mi li moku e kasi ona.", m: "My animal eats its plant."),
 ))
 
 You should already be familiar with sentences like these! In most positions in
@@ -55,10 +51,10 @@ something strange happens when #strong[󱤴 mi] or #strong[󱥞 sina] is the sub
 of the sentence:
 
 #list((
-  sentence("󱤴󱥵", "mi wawa.", "I am strong."),
-  sentence("󱥞󱤮󱤉󱤶", "sina lukin e moku.", "You see food."),
-  sentence("󱤴󱥡󱤉󱤗󱥣", "mi sona e kasi suli.", "I know the big plant."),
-  sentence("󱥞󱥡󱤉󱥣󱤗", "sina sona e suli kasi.", "You know the plant's size."),
+  sentence("mi wawa.", m: "I am strong."),
+  sentence("sina lukin e moku.", m: "You see food."),
+  sentence("mi sona e kasi suli.", m: "I know the big plant."),
+  sentence("sina sona e suli kasi.", m: "You know the plant's size."),
 ))
 
 Toki Pona has a special rule: when #strong[󱤴 mi] or #strong[󱥞 sina] is the

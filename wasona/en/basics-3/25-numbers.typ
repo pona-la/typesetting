@@ -9,12 +9,12 @@
 Let's talk numbers!
 
 #list((
-  word("󱥳", "wan", "one; united"),
-  word("󱥮", "tu", "two; divided"),
-  word("󱤭", "luka", "five, hand"),
-  word("󱤼", "mute", "many"),
-  word("󱤄", "ale", "all, every"),
-  word("󱥻", "kipisi", "piece, part; to split"),
+  word("wan", m: "one; united"),
+  word("tu", m: "two; divided"),
+  word("luka", m: "five, hand"),
+  word("mute", m: "many"),
+  word("ale", m: "all, every"),
+  word("kipisi", m: "piece, part; to split"),
 ))
 
 Toki Pona has words for 1, 2, 5, but not 3 or 4! But this is not so strange. You
@@ -22,16 +22,16 @@ can imagine #strong[󱥳 wan], #strong[󱥮 tu], #strong[󱤭 luka] like coins w
 2, and 5. Let's try counting from 1 to 10:
 
 #list((
-  word("󱥳", "wan", "one"),
-  word("󱥮", "tu", "two"),
-  word("󱥮󱥳", "tu wan", "three"),
-  word("󱥮󱥮", "tu tu", "four"),
-  word("󱤭", "luka", "five"),
-  word("󱤭󱥳", "luka wan", "six"),
-  word("󱤭󱥮", "luka tu", "seven"),
-  word("󱤭󱥮󱥳", "luka tu wan", "eight"),
-  word("󱤭󱥮󱥮", "luka tu tu", "nine"),
-  word("󱤭󱤭", "luka luka", "ten"),
+  word("wan", m: "one"),
+  word("tu", m: "two"),
+  word("tu wan", m: "three"),
+  word("tu tu", m: "four"),
+  word("luka", m: "five"),
+  word("luka wan", m: "six"),
+  word("luka tu", m: "seven"),
+  word("luka tu wan", m: "eight"),
+  word("luka tu tu", m: "nine"),
+  word("luka luka", m: "ten"),
 ))
 
 In many situations, just knowing small numbers will be enough. But if you want
@@ -43,9 +43,9 @@ large numbers below.
 Usually, numbers are just adjectives:
 
 #list((
-  word("󱤔󱥳", "kala wan", "one fish"),
-  word("󱦁󱥮󱥮", "soko tu tu", "four mushrooms"),
-  word("󱤺󱤭", "mun luka", "five months"),
+  word("kala wan", m: "one fish"),
+  word("soko tu tu", m: "four mushrooms"),
+  word("mun luka", m: "five months"),
 ))
 
 But these are #emph[cardinal] numbers: numbers that talk about quantity. There
@@ -53,10 +53,10 @@ are also #emph[ordinal] numbers: those that talk about order. To make ordinal
 numbers, just use #strong[󱤽 nanpa] + a number:
 
 #list((
-  word("󱤽", "nanpa", "number; the ...-th"),
-  word("󱤔󱤽󱥳", "kala nanpa wan", "the first fish"),
-  word("󱦁󱤽󱥮󱥮", "soko nanpa tu tu", "the fourth mushroom"),
-  word("󱤺󱤽󱤭", "mun nanpa luka", "the fifth month"),
+  word("nanpa", m: "number; the ...-th"),
+  word("kala nanpa wan", m: "the first fish"),
+  word("soko nanpa tu tu", m: "the fourth mushroom"),
+  word("mun nanpa luka", m: "the fifth month"),
 ))
 
 (By the way, #strong[󱤽 nanpa] is special! It doesn't need #strong[󱥍 pi].)

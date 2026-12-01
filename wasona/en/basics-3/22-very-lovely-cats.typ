@@ -9,16 +9,16 @@ We've recently learned #strong[󱤼 mute], which is a very useful word!
 Let's think a bit more about it. We already know how to form these phrases:
 
 #list((
-  word("󱥢󱥦", "soweli suwi", "a lovely cat"),
-  word("󱥢󱤼", "soweli mute", "many cats"),
-  word("󱥦󱤼", "suwi mute", "very lovely"),
+  word("soweli suwi", m: "a lovely cat"),
+  word("soweli mute", m: "many cats"),
+  word("suwi mute", m: "very lovely"),
 ))
 
 But what if we put them all together? Will we get #emph[many lovely cats] or
 #emph[a very lovely cat]?
 
 #list((
-  word("󱥢󱥦󱤼", "soweli suwi mute", "many lovely cats"),
+  word("soweli suwi mute", m: "many lovely cats"),
 ))
 
 This phrase means #emph[many lovely cats], because #strong[󱥦 suwi] describes
@@ -29,8 +29,8 @@ But I think #emph[my] cat is very lovely! How do I talk about it? What if I want
 This is where a new particle helps us:
 
 #list((
-  word("󱥍", "pi", "a particle that groups adjectives"),
-  word("󱥢󱥍󱥦󱤼", "soweli pi suwi mute", "a very lovely cat"),
+  word("pi", m: "a particle that groups adjectives"),
+  word("soweli pi suwi mute", m: "a very lovely cat"),
 ))
 
 Hooray! Now we can talk about a #strong[󱥢 soweli] that's #strong[󱥦󱤼 suwi mute]!
@@ -41,11 +41,11 @@ order of operations: #emph['cat sweet many'] vs #emph['cat (sweet many)'].
 Let's look at another example:
 
 #list((
-  word("󱥠󱥭", "sitelen tomo", "a photo of a house"),
-  word("󱥠󱤼", "sitelen mute", "photos"),
-  word("󱥭󱤼", "tomo mute", "houses"),
-  word("󱥠󱥭󱤼", "sitelen tomo mute", "photos of a house"),
-  word("󱥠󱥍󱥭󱤼", "sitelen pi tomo mute", "a photo of houses"),
+  word("sitelen tomo", m: "a photo of a house"),
+  word("sitelen mute", m: "photos"),
+  word("tomo mute", m: "houses"),
+  word("sitelen tomo mute", m: "photos of a house"),
+  word("sitelen pi tomo mute", m: "a photo of houses"),
 ))
 
 Again, you can think of it as #emph['photo house many'] vs #emph['photo (house
@@ -54,25 +54,21 @@ Of course, #strong[󱤼 mute] isn't the only word #strong[󱥍 pi] helps out wit
 Let's take a look at some other words:
 
 #list((
-  word("󱤑󱥔", "jan pona", "a nice person"),
-  word("󱤑󱤨", "jan lili", "a small person"),
-  word("󱥔󱤨", "pona lili", "somewhat nice"),
-  word("󱤑󱥔󱤨", "jan pona lili", "a small nice person"),
-  word("󱤑󱥍󱥔󱤨", "jan pi pona lili", "a somewhat nice person"),
+  word("jan pona", m: "a nice person"),
+  word("jan lili", m: "a small person"),
+  word("pona lili", m: "somewhat nice"),
+  word("jan pona lili", m: "a small nice person"),
+  word("jan pi pona lili", m: "a somewhat nice person"),
 ))
 
 #emph['person nice small'] vs #emph['person (nice small)'].
 
 #list((
-  word("󱥡󱥱", "sona utala", "war knowledge"),
-  word("󱥡󱥝", "sona sin", "new knowledge"),
-  word("󱥱󱥝", "utala sin", "new war"),
-  word(
-    "󱥡󱥱󱥝",
-    "sona utala sin",
-    "new war-knowledge. the knowledge is recent.",
-  ),
-  word("󱥡󱥍󱥱󱥝", "sona pi utala sin", "new-war knowledge. the war is recent."),
+  word("sona utala", m: "war knowledge"),
+  word("sona sin", m: "new knowledge"),
+  word("utala sin", m: "new war"),
+  word("sona utala sin", m: "new war-knowledge. the knowledge is recent."),
+  word("sona pi utala sin", m: "new-war knowledge. the war is recent."),
 ))
 
 #emph['knowledge war new'] vs #emph['knowledge (war new)'].

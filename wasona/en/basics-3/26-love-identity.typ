@@ -11,12 +11,12 @@ talk about #emph[really liking] someone. But that's not the same as
 you love:
 
 #list((
-  word("󱥅", "olin", "to love"),
-  word("󱥯", "unpa", "to have sex"),
-  word("󱤱", "mama", "parent"),
-  word("󱤵", "mije", "man, masculine person, husband; male"),
-  word("󱤳", "meli", "woman, feminine person, wife; female"),
-  word("󱥾", "tonsi", "non-binary, gender-nonconforming; trans"),
+  word("olin", m: "to love"),
+  word("unpa", m: "to have sex"),
+  word("mama", m: "parent"),
+  word("mije", m: "man, masculine person, husband; male"),
+  word("meli", m: "woman, feminine person, wife; female"),
+  word("tonsi", m: "non-binary, gender-nonconforming; trans"),
 ))
 
 Many language courses start with words for "man, woman, girl, boy, mother,
@@ -26,9 +26,9 @@ mostly come up when talking about social expectations about gender, and
 relationships in particular.
 
 #list((
-  sentence("󱤴󱥅󱤉󱤵󱤴", "mi olin e mije mi.", "I love my boyfriend."),
-  sentence("󱤱󱥄", "mama o!", "Mom! (or) Dad!"),
-  sentence("󱤴󱥅󱤉󱤳", "mi olin e meli.", "I'm into girls."),
+  sentence("mi olin e mije mi.", m: "I love my boyfriend."),
+  sentence("mama o!", m: "Mom! (or) Dad!"),
+  sentence("mi olin e meli.", m: "I'm into girls."),
 ))
 
 The word 'non-binary' comes from recent Western culture, but an identity that is
@@ -42,13 +42,9 @@ doesn't imply any particular culture.
 Some more examples of situations where gender could be relevant:
 
 #list((
-  sentence("󱤥󱤴󱤧󱤵", "len mi li mije.", "I dress masculine."),
-  sentence("󱤑󱥅󱤴󱤧󱥾", "jan olin mi li tonsi.", "My partner is non-binary."),
-  sentence(
-    "󱤴󱤳󱤉󱥛󱤴󱤙󱦇",
-    "mi meli e sijelo mi kepeken misikeke.",
-    "I make my body more feminine with medication.",
-  ),
+  sentence("len mi li mije.", m: "I dress masculine."),
+  sentence("jan olin mi li tonsi.", m: "My partner is non-binary."),
+  sentence("mi meli e sijelo mi kepeken misikeke.", m: "I make my body more feminine with medication."),
 ))
 
 == multiple subjects
@@ -60,18 +56,10 @@ you wouldn't know where one subject ends and another begins. To solve this
 problem, we use a new particle in between:
 
 #list((
-  word("󱤊", "en", "joins subjects"),
-  sentence("󱤴󱤊󱥆󱤧󱥬", "mi en ona li toki.", "Me and her are chatting."),
-  sentence(
-    "󱥢󱤊󱥴󱤧󱥱",
-    "soweli en waso li utala.",
-    "The animal and the bird are fighting.",
-  ),
-  sentence(
-    "󱤳󱤊󱤵󱤧󱥯",
-    "meli en mije li unpa.",
-    "The woman and the man have sex.",
-  ),
+  word("en", m: "joins subjects"),
+  sentence("mi en ona li toki.", m: "Me and her are chatting."),
+  sentence("soweli en waso li utala.", m: "The animal and the bird are fighting."),
+  sentence("meli en mije li unpa.", m: "The woman and the man have sex."),
 ))
 
 == See also

@@ -7,10 +7,10 @@
 Let's learn how to be more expressive in Toki Pona!
 
 #list((
-  word("󱥎", "pilin", "to feel, to experience; heart"),
-  word("󱤐", "jaki", "dirty, disgusting, rotten"),
-  word("󱥽", "monsuta", "scary thing, fear"),
-  word("󱥈", "pakala", "to break, to harm"),
+  word("pilin", m: "to feel, to experience; heart"),
+  word("jaki", m: "dirty, disgusting, rotten"),
+  word("monsuta", m: "scary thing, fear"),
+  word("pakala", m: "to break, to harm"),
 ))
 
 == 󱥎 pilin
@@ -19,27 +19,19 @@ To talk about how they feel, people often use the verb #strong[󱥎 pilin] with 
 adjective:
 
 #list((
-  word("󱥎󱥔", "pilin pona", "to feel good"),
-  word("󱥎󱥵", "pilin wawa", "to feel powerful"),
-  sentence("󱤴󱥎󱤾", "mi pilin nasa.", "I feel strange."),
-  sentence("󱥞󱥎󱥙", "sina pilin seme?", "How are you feeling?"),
-  sentence(
-    "󱤴󱥎󱥽󱥧󱥢",
-    "mi pilin monsuta tan soweli.",
-    "I am scared of animals.",
-  ),
+  word("pilin pona", m: "to feel good"),
+  word("pilin wawa", m: "to feel powerful"),
+  sentence("mi pilin nasa.", m: "I feel strange."),
+  sentence("sina pilin seme?", m: "How are you feeling?"),
+  sentence("mi pilin monsuta tan soweli.", m: "I am scared of animals."),
 ))
 
 You can also talk about something affecting #strong[󱥎 pilin sina], #emph[your
   sensations]:
 
 #list((
-  sentence("󱥞󱥔󱤉󱥎󱤴", "sina pona e pilin mi.", "You make me feel better."),
-  sentence(
-    "󱤝󱤧󱤐󱥩󱥎󱤴",
-    "kon li jaki tawa pilin mi.",
-    "The air feels foul to my senses.",
-  ),
+  sentence("sina pona e pilin mi.", m: "You make me feel better."),
+  sentence("kon li jaki tawa pilin mi.", m: "The air feels foul to my senses."),
 ))
 
 == Interjections
@@ -51,25 +43,25 @@ responses in conversation.
 Let's look at a few common Toki Pona interjections:
 
 #list((
-  word("󱥬", "toki!", "Hello! Let's talk!"),
-  word("󱥔", "pona!", "Good!"),
-  word("󱥡", "sona.", "I see. Understood. Got it."),
-  word("󱥵", "wawa!", "Incredible! Amazing!"),
-  word("󱤬", "lon.", "That's true."),
-  word("󱤖󱥔", "kama pona!", "Welcome!"),
+  word("toki!", m: "Hello! Let's talk!"),
+  word("pona!", m: "Good!"),
+  word("sona.", m: "I see. Understood. Got it."),
+  word("wawa!", m: "Incredible! Amazing!"),
+  word("lon.", m: "That's true."),
+  word("kama pona!", m: "Welcome!"),
 ))
 
 But it's not a complete list! In the right context, almost anything could be an
 interjection:
 
 #list((
-  word("󱥑", "pipi!", "(Aaah!) A bug!"),
+  word("pipi!", m: "(Aaah!) A bug!"),
 ))
 
 One special interjection, however, is #strong[󱤀 a]:
 
 #list((
-  word("󱤀", "a", "ah, huh, oh"),
+  word("a", m: "ah, huh, oh"),
 ))
 
 It's less of a word, and more of a stand-in for any sorts of sounds of
@@ -77,19 +69,15 @@ excitement, hesitation, joy we might make. It often goes with other
 interjections, or in full sentences:
 
 #list((
-  word("󱥦󱤀", "suwi a!", "How sweet!"),
-  word("󱤀󱤘", "a, ken.", "Ah, perhaps."),
-  word("󱤀‌󱤀‌󱤀", "a a a!", "hahaha!"),
+  word("suwi a!", m: "How sweet!"),
+  word("a, ken.", m: "Ah, perhaps."),
+  word("a a a!", m: "hahaha!", sp: "󱤀‌󱤀‌󱤀"),
 ))
 
 When used in full sentences, it emphasises whatever it comes after:
 
 #list((
-  sentence(
-    "󱤴󱥡󱤂󱤀󱤉󱥁",
-    "mi sona ala a e ni!",
-    "I do not know that!",
-  ),
+  sentence("mi sona ala a e ni!", m: "I do not know that!"),
 ))
 
 == Polite by default

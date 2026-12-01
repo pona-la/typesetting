@@ -6,8 +6,6 @@
 
 Learning resources for Toki Pona are abundant. You can certainly learn Toki Pona using some of those instead! I'd like to share the ones I think are good, what I particularly like about them, and what I've tried to improve upon.
 
-
-
 == lipu sona pona by jan Lentan <00-01-other-courses-lipu-sona-pona-by-jan-lentan>
 
 #link("https://lipu-sona.pona.la/")[lipu sona pona] is a course written in 2020–2022. Compared to online courses before it, #emph[lipu sona pona] has made great strides to show Toki Pona as it's used today! It's been translated to German, Spanish, Esperanto, Polish, Portuguese, Russian, and Chinese.

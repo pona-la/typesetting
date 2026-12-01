@@ -8,40 +8,24 @@ We live in a society! Let's learn some words that are useful for navigating a
 society:
 
 #list((
-  word("󱤟", "kulupu", "community, team, group"),
-  word("󱤿", "nasin", "way, method, tradition, path"),
-  word("󱤋", "esun", "to swap, to trade; market, shop"),
-  word("󱤲", "mani", "money, valuable thing"),
-  word("󱤷", "moli", "dead; to kill"),
-  word("󱤼", "mute", "many, very"),
+  word("kulupu", m: "community, team, group"),
+  word("nasin", m: "way, method, tradition, path"),
+  word("esun", m: "to swap, to trade; market, shop"),
+  word("mani", m: "money, valuable thing"),
+  word("moli", m: "dead; to kill"),
+  word("mute", m: "many, very"),
 ))
 
 Let's use the new words in sentences:
 
 #list((
-  sentence("󱤿󱤼󱤧󱤬", "nasin mute li lon.", "There are many traditions."),
-  sentence("󱤑󱤧󱥉󱤬󱤟", "jan li pali lon kulupu.", "People work in teams."),
-  sentence(
-    "󱤥󱥔󱤧󱥷󱤉󱤲󱤼",
-    "len pona li wile e mani mute.",
-    "Good clothes require a lot of money.
-Good clothes are expensive.",
-  ),
-  sentence(
-    "󱤑󱤼󱤧󱤷󱥧󱥱󱥣",
-    "jan mute li moli tan utala suli.",
-    "Many people died because of the war.",
-  ),
-  sentence(
-    "󱤴󱥷󱤋󱤉󱥢󱤴",
-    "mi wile esun e soweli mi.",
-    "I would like to sell my cow.",
-  ),
-  sentence(
-    "󱤴󱥷󱤂󱤋󱤉󱥢󱥞",
-    "mi wile ala esun e soweli sina.",
-    "I don't want to buy your cow.",
-  ),
+  sentence("nasin mute li lon.", m: "There are many traditions."),
+  sentence("jan li pali lon kulupu.", m: "People work in teams."),
+  sentence("len pona li wile e mani mute.", m: "Good clothes require a lot of money.
+Good clothes are expensive."),
+  sentence("jan mute li moli tan utala suli.", m: "Many people died because of the war."),
+  sentence("mi wile esun e soweli mi.", m: "I would like to sell my cow."),
+  sentence("mi wile ala esun e soweli sina.", m: "I don't want to buy your cow."),
 ))
 
 Here is something fun you might notice: #strong[󱤋 esun] generally means 'to
@@ -55,18 +39,10 @@ pronouns #strong[󱤴 mi], #strong[󱥞 sina], #strong[󱥆 ona] all that often,
 #strong[󱤼 mute] is so useful that it does that quite frequently:
 
 #list((
-  word("󱤴󱤼", "mi mute", "we, many of us"),
-  sentence(
-    "󱤟󱥉󱤧󱤓󱤉󱤴󱤼",
-    "kulupu pali li jo e mi mute.",
-    "The labour union includes a lot of us.",
-  ),
-  word("󱥞󱤼", "sina mute", "you lot, you guys, y'all"),
-  sentence(
-    "󱥆󱤧󱤘󱥠󱤉󱥞󱤼",
-    "ona li ken sitelen e sina mute.",
-    "They can take a picture of you guys.",
-  ),
+  word("mi mute", m: "we, many of us"),
+  sentence("kulupu pali li jo e mi mute.", m: "The labour union includes a lot of us."),
+  word("sina mute", m: "you lot, you guys, y'all"),
+  sentence("ona li ken sitelen e sina mute.", m: "They can take a picture of you guys."),
 ))
 
 Remember the special rule that says: "when #strong[󱤴 mi] or #strong[󱥞 sina] is
@@ -74,8 +50,8 @@ the subject of the sentence, we remove the #strong[󱤧 li]"? That rule is quite
 specific! Take a look at these sentences:
 
 #list((
-  sentence("󱤴󱤼󱤧󱤕󱤻", "mi mute li kalama musi.", "We perform music together."),
-  sentence("󱥞󱤼󱤧󱥡󱤉󱥁", "sina mute li sona e ni.", "Many of you know this."),
+  sentence("mi mute li kalama musi.", m: "We perform music together."),
+  sentence("sina mute li sona e ni.", m: "Many of you know this."),
 ))
 
 Notice how the #strong[󱤧 li] isn't dropped. This is because the subject isn't

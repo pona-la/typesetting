@@ -8,18 +8,18 @@ Now that you know how to read Toki Pona, it's time to learn words and sentences!
 Here are some words for things:
 
 #list((
-  word("󱥢", "soweli", "land animal, like a cat, dog, cow, mouse, elephant"),
-  word("󱥴", "waso", "bird, like a pigeon, goose, owl"),
-  word("󱥑", "pipi", "insect, like a beetle, ant, butterfly, spider"),
-  word("󱤗", "kasi", "plant, like a clover, birch tree, cactus, moss"),
+  word("soweli", m: "land animal, like a cat, dog, cow, mouse, elephant"),
+  word("waso", m: "bird, like a pigeon, goose, owl"),
+  word("pipi", m: "insect, like a beetle, ant, butterfly, spider"),
+  word("kasi", m: "plant, like a clover, birch tree, cactus, moss"),
 ))
 
 And here are some words for actions:
 
 #list((
-  word("󱤶", "moku", "to consume"),
-  word("󱤮", "lukin", "to see"),
-  word("󱥡", "sona", "to know"),
+  word("moku", m: "to consume"),
+  word("lukin", m: "to see"),
+  word("sona", m: "to know"),
 ))
 
 A very common kind of sentence is called a "subject-verb-object" sentence. This
@@ -27,10 +27,10 @@ means that one thing (the subject) does something to another thing (the object).
 Let's make a few sentences:
 
 #list((
-  sentence("󱥢󱤧󱤶󱤉󱤗", "soweli li moku e kasi.", "The animal eats plants."),
-  sentence("󱥴󱤧󱤶󱤉󱥑", "waso li moku e pipi.", "The bird eats bugs."),
-  sentence("󱥑󱤧󱤮󱤉󱥢", "pipi li lukin e soweli.", "The insect sees an animal."),
-  sentence("󱥴󱤧󱥡󱤉󱤗", "waso li sona e kasi.", "The bird knows the tree."),
+  sentence("soweli li moku e kasi.", m: "The animal eats plants."),
+  sentence("waso li moku e pipi.", m: "The bird eats bugs."),
+  sentence("pipi li lukin e soweli.", m: "The insect sees an animal."),
+  sentence("waso li sona e kasi.", m: "The bird knows the tree."),
 ))
 
 Here's what we can learn:

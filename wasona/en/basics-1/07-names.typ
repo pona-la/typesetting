@@ -11,20 +11,20 @@ someone or something in particular.
 Let\'s learn the words for things that often have names:
 
 #list((
-  word("󱥂", "nimi", "name, word"),
-  word("󱤑", "jan", "person"),
-  word("󱥠", "sitelen", "image, writing; to draw, to write"),
-  word("󱥬", "toki", "speech, language; to talk, to speak"),
-  word("󱤰", "ma", "land, country"),
-  word("󱥭", "tomo", "building, room, home"),
+  word("nimi", m: "name, word"),
+  word("jan", m: "person"),
+  word("sitelen", m: "image, writing; to draw, to write"),
+  word("toki", m: "speech, language; to talk, to speak"),
+  word("ma", m: "land, country"),
+  word("tomo", m: "building, room, home"),
 ))
 
 You already know one name: #emph[sitelen Lasina]! Let\'s look at some names of
 people:
 
 #list((
-  sentence("󱤑󱦐󱥁󱥆󱥴󱤂󱦑", "jan Nowa", "person named Noah (from English 'Noah')"),
-  sentence("󱤑󱦐󱤉󱤶󱤂󱦑", "jan Ema", "person named Emma (from English 'Emma')"),
+  sentence("jan Nowa", m: "person named Noah (from English 'Noah')"),
+  sentence("jan Ema", m: "person named Emma (from English 'Emma')"),
 ))
 
 From these names you can see:
@@ -42,17 +42,9 @@ People aren\'t the only ones to have names! Let\'s look at a language, a
 country, and a city:
 
 #list((
-  sentence(
-    "󱥬󱦐󱤗󱤂󱥁󱥣󱤉󱦑",
-    "toki Kanse",
-    "language named French (from French 'français')",
-  ),
-  sentence("󱤰󱦐󱥬󱥆󱥣󱤍󱦑", "ma Tosi", "land named Germany (from German 'Deutsch')"),
-  sentence(
-    "󱤰󱥭󱦐󱤧󱥆󱤶󱤂󱦑",
-    "ma tomo Loma",
-    "land of buildings named Rome (from Latin 'Rōma')",
-  ),
+  sentence("toki Kanse", m: "language named French (from French 'français')"),
+  sentence("ma Tosi", m: "land named Germany (from German 'Deutsch')"),
+  sentence("ma tomo Loma", m: "land of buildings named Rome (from Latin 'Rōma')"),
 ))
 
 These names tell us more about how a Toki Pona name is made:
@@ -71,25 +63,13 @@ These names tell us more about how a Toki Pona name is made:
 Let\'s practice using the new words and names in sentences:
 
 #list((
-  sentence("󱥴󱤧󱤮󱤉󱤰", "waso li lukin e ma.", "The bird looks at the land."),
-  sentence("󱤑󱤧󱥬󱤉󱥭", "jan li toki e tomo.", "People speak about a house."),
-  sentence("󱤑󱥔󱤧󱥬󱥔", "jan pona li toki pona.", "Pleasant people speak well."),
-  sentence("󱥂󱥆󱤧󱤑󱦐󱤗󱤉󱥁󱥬󱤂󱦑", "nimi ona li jan Kenta.", "His name is Kenta."),
-  sentence(
-    "󱤑󱦐󱥣󱥱󱥁󱤍󱥬󱤂󱦑󱤧󱥠󱤉󱥑",
-    "jan Sunita li sitelen e pipi.",
-    "Sunita draws a bug.",
-  ),
-  sentence(
-    "󱤑󱦐󱥁󱤍󱥁󱤂󱦑󱤧󱥬󱦐󱤗󱤂󱥁󱥣󱤉󱦑",
-    "jan Nina li toki Kanse.",
-    "Nina speaks French.",
-  ),
-  sentence(
-    "󱤑󱦐󱤉󱤶󱤂󱦑󱤧󱥡󱥔󱤉󱤰󱦐󱥬󱥆󱥣󱤍󱦑",
-    "jan Ema li sona pona e ma Tosi.",
-    "Emma knows Germany well.",
-  ),
+  sentence("waso li lukin e ma.", m: "The bird looks at the land."),
+  sentence("jan li toki e tomo.", m: "People speak about a house."),
+  sentence("jan pona li toki pona.", m: "Pleasant people speak well."),
+  sentence("nimi ona li jan Kenta.", m: "His name is Kenta."),
+  sentence("jan Sunita li sitelen e pipi.", m: "Sunita draws a bug."),
+  sentence("jan Nina li toki Kanse.", m: "Nina speaks French."),
+  sentence("jan Ema li sona pona e ma Tosi.", m: "Emma knows Germany well."),
 ))
 
 #exercises("07")

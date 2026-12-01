@@ -19,17 +19,13 @@ entirety of our complex world. But they help us make sense of it. So let's learn
 some Toki Pona words that are useful for describing them:
 
 #list((
-  word("󱤝", "kon", "air, soul, essence, meaning"),
-  word("󱥪", "telo", "water, a thin liquid"),
-  word(
-    "󱤜",
-    "ko",
-    "a soft solid or thick liquid, like sand, clay, dough, glue",
-  ),
-  word("󱤛", "kiwen", "a hard solid, like stone, wood, metal"),
-  word("󱥗", "seli", "fire, hot, to burn"),
-  word("󱤦", "lete", "cold"),
-  word("󱥚", "sewi", "sky; high, divine"),
+  word("kon", m: "air, soul, essence, meaning"),
+  word("telo", m: "water, a thin liquid"),
+  word("ko", m: "a soft solid or thick liquid, like sand, clay, dough, glue"),
+  word("kiwen", m: "a hard solid, like stone, wood, metal"),
+  word("seli", m: "fire, hot, to burn"),
+  word("lete", m: "cold"),
+  word("sewi", m: "sky; high, divine"),
 ))
 
 Just like classical elements, Toki Pona words often feel broad, encompassing
@@ -50,27 +46,15 @@ situations! And that comes with time and practice.
 Let's learn to use these words in phrases and sentences:
 
 #list((
-  word("󱤛󱤗", "kiwen kasi", "the hard stuff of a plant, wood"),
-  word("󱤜󱤦", "ko lete", "cold fluff, snow"),
-  word("󱤝󱥚", "kon sewi", "divine spirit"),
-  word("󱥪󱤾", "telo nasa", "liquid that causes drunkenness, alcohol"),
-  sentence("󱤦󱤧󱤈󱤉󱤶", "lete li awen e moku.", "Coldness preserves the food."),
-  sentence(
-    "󱥗󱤧󱤶󱤉󱤛󱤗",
-    "seli li moku e kiwen kasi.",
-    "The fire consumed the wood.",
-  ),
-  sentence(
-    "󱥪󱤧󱤖󱥧󱥚",
-    "telo li kama tan sewi.",
-    "Water is falling from the sky.
-(It's raining.)",
-  ),
-  sentence(
-    "󱥄󱤖󱥡󱤉󱤝󱥬",
-    "o kama sona e kon toki!",
-    "Learn the meaning of the speech!",
-  ),
+  word("kiwen kasi", m: "the hard stuff of a plant, wood"),
+  word("ko lete", m: "cold fluff, snow"),
+  word("kon sewi", m: "divine spirit"),
+  word("telo nasa", m: "liquid that causes drunkenness, alcohol"),
+  sentence("lete li awen e moku.", m: "Coldness preserves the food."),
+  sentence("seli li moku e kiwen kasi.", m: "The fire consumed the wood."),
+  sentence("telo li kama tan sewi.", m: "Water is falling from the sky.
+(It's raining.)"),
+  sentence("o kama sona e kon toki!", m: "Learn the meaning of the speech!"),
 ))
 
 #exercises("13")

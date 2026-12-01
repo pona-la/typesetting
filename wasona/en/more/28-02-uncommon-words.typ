@@ -43,14 +43,14 @@ Below is a list of words that are #emph[less commonly used], but still in use by
 These two words also require a history note:
 
 #list((
-  more-word("pu", m: [(to interact with) #emph[Toki Pona: The Language of Good (2014)], by Sonja Lang]),
-  more-word("ku", m: [(to interact with) #emph[Toki Pona Dictionary (2021)], by Sonja Lang]),
+  word("pu", m: [(to interact with) #emph[Toki Pona: The Language of Good (2014)], by Sonja Lang]),
+  word("ku", m: [(to interact with) #emph[Toki Pona Dictionary (2021)], by Sonja Lang]),
 ))
 
 These words refer specifically to books made by #link("https://tokipona.org/")[Sonja Lang], the creator of Toki Pona. Why do they have specialised words? Maybe because they're funny. Maybe because people love to talk about what's in the books, and what's not in the books — so these words come in handy.
 
 #list((
-  more-word("su", m: [(to interact with) 'The Wonderful Wizard of Oz (Toki Pona edition)'], glyphs: "󱦦"),
+  word("su", m: [(to interact with) 'The Wonderful Wizard of Oz (Toki Pona edition)'], sp: "󱦦"),
 ))
 
 #strong[󱦦 su] refers to the third book by Sonja Lang after #strong[󱤪󱥕 lipu pu] and #strong[󱤪󱦈 lipu ku]. It was published in 2024. Our polling says fewer people use the word #strong[󱦦 su] than the words #strong[󱥕 pu] and #strong[󱦈 ku]. Why is that? The exact cause-and-effect is hard to trace, but here are some observations:
@@ -63,7 +63,7 @@ Food for thought: is there a practical difference between thinking of #strong[su
 == lanpan <28-02-uncommon-words-lanpan>
 
 #list((
-  more-word("lanpan", m: [to steal, to take]),
+  word("lanpan", m: [to steal, to take]),
 ))
 
 #strong[󱦅 lanpan] was created in 2017. Its use has remained reasonably stable since then, though still a lot of people report not using it. Its appeal probably comes from wanting an opposition between #emph[put] (#strong[󱥌 pana]) and #emph[take]. The more established way to say "take" is #strong[kama jo] or 'to begin to have'.
@@ -75,7 +75,7 @@ Over time, it has slowly drifted from meaning 'to take' (its original purpose) t
 == majuna <28-02-uncommon-words-majuna>
 
 #list((
-  more-word("majuna", m: [old]),
+  word("majuna", m: [old]),
 ))
 
 #strong[󱦢 majuna] was one of the early words created for the language, but it was not included by Sonja Lang in her 2014 publication. It saw a resurgence in 2017, as the early #emph[ma pona] Discord was keen on early rejected words. Since then, you would see it from time to time. In 2024 its self-reported use jumped up — maybe due to the publication of #strong[󱤪󱦦 lipu su], where Sonja Lang uses #strong[󱦢 majuna].
@@ -83,15 +83,15 @@ Over time, it has slowly drifted from meaning 'to take' (its original purpose) t
 We can talk about oldness with common words:
 
 #list((
-  more-sentence("mama mama mi li awen lon tenpo suli.", m: [My grandparent has lived for a long time.]),
-  more-sentence("len ni li sin ala.", m: [These clothes are worn out.]),
-  more-sentence("toki Emeki li toki pi tenpo weka.", m: [Sumerian is an ancient language.]),
+  sentence("mama mama mi li awen lon tenpo suli.", m: [My grandparent has lived for a long time.]),
+  sentence("len ni li sin ala.", m: [These clothes are worn out.]),
+  sentence("toki Emeki li toki pi tenpo weka.", m: [Sumerian is an ancient language.]),
 ))
 
 == meso <28-02-uncommon-words-meso>
 
 #list((
-  more-word("meso", m: [middle, neither of the two extremes]),
+  word("meso", m: [middle, neither of the two extremes]),
 ))
 
 #strong[󱦂 meso] was created by jan Olipija in 2020. jan Olipija wanted to be able to describe being 'hard of hearing' as neither hearing nor deaf, without emotional connotations. #strong[󱤠󱥈 kute pakala] or #strong[󱤠󱤨 kute lili] may be unthoughtful, and #strong[󱤠󱤏 kute insa] may be misunderstood, for example, as talking about the inner ear.
@@ -99,15 +99,15 @@ We can talk about oldness with common words:
 However, most people using #strong[󱦂 meso] today are unaware of its origins, and use it as a generic translation for 'in-between, middle, average'. For that purpose, #strong[󱤏 insa] usually works just fine. #strong[󱤾󱤂 nasa ala] or #strong[󱤨 lili] might also work for you. Sentences such as these are usually more insightful than #strong[󱦂 meso]:
 
 #list((
-  more-sentence("telo en nena la tomo li lon insa.", m: [As for the river and the hill, the house is in between them.]),
-  more-sentence("suli sijelo la mi nasa ala.", m: [As for my height (or weight), I'm fairly average.]),
-  more-sentence("mi pilin pona lili.", m: [I feel somewhat fine. I feel about average.]),
+  sentence("telo en nena la tomo li lon insa.", m: [As for the river and the hill, the house is in between them.]),
+  sentence("suli sijelo la mi nasa ala.", m: [As for my height (or weight), I'm fairly average.]),
+  sentence("mi pilin pona lili.", m: [I feel somewhat fine. I feel about average.]),
 ))
 
 == epiku <28-02-uncommon-words-epiku>
 
 #list((
-  more-word("epiku", m: [epic, awesome, amazing]),
+  word("epiku", m: [epic, awesome, amazing]),
 ))
 
 #strong[󱦃 epiku] was created in 2019, and reached its peak popularity in 2020. It's most frequently used as an interjection. It's technically from French, but everyone understands its popularity is directly related to English.
@@ -117,7 +117,7 @@ We saw #strong[󱦃 epiku] and similar English-derived interjections quite a bit
 == jasima <28-02-uncommon-words-jasima>
 
 #list((
-  more-word("jasima", m: [mirror, to mirror]),
+  word("jasima", m: [mirror, to mirror]),
 ))
 
 #strong[jasima] was created in 2018. It was probably created to fill some 'gap' for the meaning of 'opposite'. Toki Pona has a preposition #strong[sama] 'same as', but no dedicated preposition meaning 'opposite to'.
@@ -125,15 +125,15 @@ We saw #strong[󱦃 epiku] and similar English-derived interjections quite a bit
 This meaning was very confusing, and so in practice, the word has slowly morphed into something about mirrors. Of course, Toki Pona has many ways to talk about opposition, reflection, and mirrors:
 
 #list((
-  more-sentence("mi lukin e mi lon sinpin.", m: [I look at myself in the mirror.]),
-  more-sentence("ilo lukin li pana e sitelen ante.", m: [The mirror gives off an inverse image.]),
-  more-sentence("sinpin pi tomo mi li lukin e sinpin pi tomo sina.", m: [My building faces yours. My building is opposite yours.]),
+  sentence("mi lukin e mi lon sinpin.", m: [I look at myself in the mirror.]),
+  sentence("ilo lukin li pana e sitelen ante.", m: [The mirror gives off an inverse image.]),
+  sentence("sinpin pi tomo mi li lukin e sinpin pi tomo sina.", m: [My building faces yours. My building is opposite yours.]),
 ))
 
 == nimisin <28-02-uncommon-words-nimisin>
 
 #list((
-  more-word("nimisin", m: [any non-pu word; any new word; any joke word], glyphs: "󱥂󱥝"),
+  word("nimisin", m: [any non-pu word; any new word; any joke word], sp: "󱥂󱥝"),
 ))
 
 The Toki Pona community has a complicated relationship with Toki Pona words.
@@ -152,7 +152,7 @@ If you're a learner, "used or unused" is the most important thing! For this purp
 == oko <28-02-uncommon-words-oko>
 
 #list((
-  more-word("oko", m: [eye]),
+  word("oko", m: [eye]),
 ))
 
 #strong[󱥺 oko] was one of the early words created for the language, but in her 2014 publication, Sonja Lang presented #strong[󱥺 oko] and #strong[󱤮 lukin] as synonyms. Early Toki Pona wasn't quite as creative with nouns converting into verbs and the other way round, so as people got better at the language, it became more obvious that #strong[󱤮 lukin], when used a noun, can simply replace #strong[󱥺 oko] entirely, so a separate word for 'eye' is no longer needed.
@@ -160,7 +160,7 @@ If you're a learner, "used or unused" is the most important thing! For this purp
 == linluwi <28-02-uncommon-words-linluwi>
 
 #list((
-  more-word("linluwi", m: [the Internet, network], glyphs: " "),
+  word("linluwi", m: [the Internet, network], sp: " "),
 ))
 
 #strong[linluwi] gained popularity in 2020, and has remained relatively stable since then.
@@ -174,7 +174,7 @@ Of course, your wording is likely going to be different in another situation! Pe
 == ali <28-02-uncommon-words-ali>
 
 #list((
-  more-word("ali", m: [all, every, 100], glyphs: "󱤄"),
+  word("ali", m: [all, every, 100], sp: "󱤄"),
 ))
 
 #strong[󱤄 ali] is an alternate pronunciation and spelling of #strong[󱤄 ale]. The meaning is the same. It was created early on, because some early Toki Pona speakers were uncomfortable with #strong[󱤄 ale] being so similar to #strong[󱤂 ala]. Since then, #strong[󱤄 ale] has been the default or first entry since 2001, including in all official websites and books.
@@ -184,14 +184,14 @@ Between 2001 and 2017, both pronunciations were about equally frequent. Starting
 == usawi <28-02-uncommon-words-usawi>
 
 #list((
-  more-word("usawi", m: [magic], glyphs: " "),
+  word("usawi", m: [magic], sp: " "),
 ))
 
 #strong[usawi] was created in 2019 to refer to magic or technology so complex it's indistinguishable from magic. The technology-related meaning never took off, so today people understand #strong[usawi] as just magic and everything related to it. Toki Pona can talk about magic using words such as #strong[󱥵 wawa], #strong[󱤾 nasa], and #strong[󱤘 ken]:
 
 #list((
-  more-sentence("mi o suli e ken utala mi.", m: [I should learn another attack spell.]),
-  more-sentence("o toki ala e wawa pi tenpo weka, jan nasa o. tenpo open ona la mi lon.", m: [Do not cite the Deep Magic to me, Witch! I was there when it was written.]),
+  sentence("mi o suli e ken utala mi.", m: [I should learn another attack spell.]),
+  sentence("o toki ala e wawa pi tenpo weka, jan nasa o. tenpo open ona la mi lon.", m: [Do not cite the Deep Magic to me, Witch! I was there when it was written.]),
 ))
 
 The word #strong[usawi] influenced the name of a prominent Toki Pona musician, #link("https://www.youtube.com/@janusawi8794")[jan Usawi].
@@ -201,8 +201,8 @@ Food for thought: in a world where magic definitely exists, is magic seen as str
 == texture words <28-02-uncommon-words-texture-words>
 
 #list((
-  more-word("kiki", m: [pointy, sharp], glyphs: " "),
-  more-word("puwa", m: [fluffy, soft], glyphs: " "),
+  word("kiki", m: [pointy, sharp], sp: " "),
+  word("puwa", m: [fluffy, soft], sp: " "),
 ))
 
 #strong[kiki] and #strong[puwa] were created in 2020-2021, and refer to how things feel to the touch. They sound much like #link("https://en.wikipedia.org/wiki/Bouba_and_kiki")[bouba and kiki], nonsense words created to test sound symbolism across the world's languages. #strong[kiki] is directly inspired by bouba and kiki, while #strong[puwa] is more of a happy coincidence.
@@ -210,8 +210,8 @@ Food for thought: in a world where magic definitely exists, is magic seen as str
 Toki Pona can describe sharpness and fluffiness in full sentences. It helps to describe what your skin or hands feels:
 
 #list((
-  more-sentence("palisa selo soweli li pakala lili e luka mi.", m: [The animal is spiky.]),
-  more-sentence("linja soweli li sama ko tawa luka mi.", m: [The animal's fur is fluffy.]),
+  sentence("palisa selo soweli li pakala lili e luka mi.", m: [The animal is spiky.]),
+  sentence("linja soweli li sama ko tawa luka mi.", m: [The animal's fur is fluffy.]),
 ))
 
 == wuwojiti <28-02-uncommon-words-wuwojiti>
@@ -221,7 +221,7 @@ Toki Pona can describe sharpness and fluffiness in full sentences. It helps to d
 == omekapo <28-02-uncommon-words-omekapo>
 
 #list((
-  more-word("omekapo", m: [eat a good fish!], glyphs: " "),
+  word("omekapo", m: [eat a good fish!], sp: " "),
 ))
 
 #strong[omekapo] was created in 2020 in reference to a 2019 Toki Pona meetup in Texas, where Sonja Lang signed a copy of #strong[lipu pu] belonging to jan Maliku, and wrote: #emph['o moku e kala pona.'] The event took place at a sushi restaurant, so she was wishing jan Maliku to enjoy their food. The community enjoyed this story, and it became an in-joke way to say 'goodbye'. It was common knowledge in 2020, but quickly went obscure afterwards.
@@ -229,35 +229,35 @@ Toki Pona can describe sharpness and fluffiness in full sentences. It helps to d
 The common ways to say 'goodbye' include:
 
 #list((
-  more-sentence("mi tawa.", m: [I'm going.]),
-  more-sentence("o tawa pona!", m: [Go well!]),
+  sentence("mi tawa.", m: [I'm going.]),
+  sentence("o tawa pona!", m: [Go well!]),
 ))
 
 == quotation words <28-02-uncommon-words-quotation-words>
 
 #list((
-  more-word("te", m: [opens a quote], glyphs: "󱦞"),
-  more-word("to", m: [closes a quote], glyphs: "󱦟"),
+  word("te", m: [opens a quote], sp: "󱦞"),
+  word("to", m: [closes a quote], sp: "󱦟"),
 ))
 
 #strong[󱦞 te] and #strong[󱦟 to] were created in 2020. At first, they were created to distinguish talking #emph[about] something and #emph[saying] something. Of course, we can draw this distinction with core words, too:
 
 #list((
-  more-sentence("mi toki e ijo pona.", m: [I speak of matters related to goodness.]),
-  more-sentence("mi toki e nimi Pona.", m: [I say the word #emph['pona'].]),
+  sentence("mi toki e ijo pona.", m: [I speak of matters related to goodness.]),
+  sentence("mi toki e nimi Pona.", m: [I say the word #emph['pona'].]),
 ))
 
 Over the years, #strong[󱦞 te] and #strong[󱦟 to] largely disappeared as #emph[words], but people continue to use them frequently when typing in sitelen pona. They act as a convenient shortcut to type a CJK-style corner bracket:
 
 #list((
-  more-sentence("sina toki tawa mi: \"mi wile moli\"", m: [you tell me: "i want to die"], glyphs: "󱥞󱥬󱥩󱤴󱦞󱤴󱥷󱤷󱦟"),
+  sentence("sina toki tawa mi: \"mi wile moli\"", m: [you tell me: "i want to die"], sp: "󱥞󱥬󱥩󱤴󱦞󱤴󱥷󱤷󱦟"),
 ))
 
 == kokosila <28-02-uncommon-words-kokosila>
 
 #list((
-  more-word("toki pona taso", m: [only Toki Pona]),
-  more-word("kokosila", m: [to speak a different language, despite #strong[󱥬󱥔󱥨 toki pona taso]]),
+  word("toki pona taso", m: [only Toki Pona]),
+  word("kokosila", m: [to speak a different language, despite #strong[󱥬󱥔󱥨 toki pona taso]]),
 ))
 
 #strong[󱥬󱥔󱥨 toki pona taso] describes a situation where people agree to talk to each other #emph[only in Toki Pona]. This usually happens within a Discord channel or an event. #strong[󱥬󱥔󱥨 toki pona taso] helps people develop their Toki Pona skills by giving them a reason to speak the language instead of falling back on a different common tongue, like English.
@@ -265,26 +265,26 @@ Over the years, #strong[󱦞 te] and #strong[󱦟 to] largely disappeared as #em
 #strong[󱦄 kokosila] is a recent joke describing a phenomenon in Esperanto: to #emph[#link("https://en.wiktionary.org/wiki/krokodili#Esperanto")['krokodili']] is to speak among Esperantists in a language besides Esperanto. The most frequent use of #strong[󱦄 kokosila] is to call other speakers to get back on the same language we're here to learn and speak: #strong[󱥄󱦄󱤂 o kokosila ala!]. Of course, we can easily do that with just core words:
 
 #list((
-  more-word("o toki pona!", m: [Speak Toki Pona! Speak clearly! #emph[Ne krokodilu!]]),
+  word("o toki pona!", m: [Speak Toki Pona! Speak clearly! #emph[Ne krokodilu!]]),
 ))
 
 == powe <28-02-uncommon-words-powe>
 
 #list((
-  more-word("powe", m: [fake, false]),
+  word("powe", m: [fake, false]),
 ))
 
 #strong[󱦣 powe] was made at some point in the 2000s. It shares a similar story with #strong[󱦡 apeja]: early experiment, received a sitelen pona glyph by the community, declined since 2021. We can express that something is 'false' or 'unreal' using core words:
 
 #list((
-  more-sentence("ni li lon ala!", m: [This is not true!]),
-  more-sentence("ma ni li lon lawa mi taso.", m: [This place only exists in my mind.]),
+  sentence("ni li lon ala!", m: [This is not true!]),
+  sentence("ma ni li lon lawa mi taso.", m: [This place only exists in my mind.]),
 ))
 
 == apeja <28-02-uncommon-words-apeja>
 
 #list((
-  more-word("apeja", m: [shame, embarrassment, dishonor]),
+  word("apeja", m: [shame, embarrassment, dishonor]),
 ))
 
 #strong[󱦡 apeja] was made as 'an experimental idea in a forum post' in 2009. In 2016-2020, it was one of the more popular words on this list, and was one of the first words to receive a #emph[sitelen pona] glyph by the community. Since 2021, it slowly faded to obscurity.
@@ -296,15 +296,15 @@ In casual conversation, #strong[pilin anpa] adequately describes apeja.
 == isipin <28-02-uncommon-words-isipin>
 
 #list((
-  more-word("isipin", m: [to think], glyphs: " "),
+  word("isipin", m: [to think], sp: " "),
 ))
 
 #strong[isipin] was created in 2020. Usually people start using it because they don't know how to say 'to think'. Toki Pona has several ways to talk about thoughts. You can use different ones, depending on your intentions:
 
 #list((
-  more-sentence("mi toki insa e pilin mi.", m: [I'm pondering my feelings. (= talking internally)]),
-  more-sentence("mi pilin e ni: ...", m: [I think that... (= believe, feel)], glyphs: "󱤴󱥎󱤉󱥁"),
-  more-sentence("mi sitelen insa e ma.", m: [I imagine a landscape. (= draw internally)]),
+  sentence("mi toki insa e pilin mi.", m: [I'm pondering my feelings. (= talking internally)]),
+  sentence("mi pilin e ni: ...", m: [I think that... (= believe, feel)], sp: "󱤴󱥎󱤉󱥁"),
+  sentence("mi sitelen insa e ma.", m: [I imagine a landscape. (= draw internally)]),
 ))
 
 #strong[󱥬󱤏 toki insa] is taught in the foreword of the 2014 book.
@@ -312,8 +312,8 @@ In casual conversation, #strong[pilin anpa] adequately describes apeja.
 == number words <28-02-uncommon-words-number-words>
 
 #list((
-  more-word("san", m: [three], glyphs: " "),
-  more-word("po", m: [four], glyphs: " "),
+  word("san", m: [three], sp: " "),
+  word("po", m: [four], sp: " "),
 ))
 
 Over the years, some people have felt discomfort from the Toki Pona number system(s). Some people would design systems that more closely matched those they're familiar with, particularly Indo-European and Sinitic numerals, which have one root word for each word from 1 to 10.
@@ -325,8 +325,8 @@ In the end, none of those systems gained much popularity. We can easily express 
 == portmanteaus <28-02-uncommon-words-portmanteaus>
 
 #list((
-  more-word("kamalawala", m: [anarchy], glyphs: " "),
-  more-word("wasoweli", m: [both-bird-and-mammal-like creature], glyphs: " "),
+  word("kamalawala", m: [anarchy], sp: " "),
+  word("wasoweli", m: [both-bird-and-mammal-like creature], sp: " "),
 ))
 
 These two words are interesting because they share pretty much the same creation story. They are shortenings or portmanteaus of existing Toki Pona words, created within a specific story — jan Wesu's #link("https://discord.com/channels/301377942062366741/340307145373253642/721262364187426836")[jan pi kamalawala] and akesi kon Nalasuni's #link("https://discord.com/channels/301377942062366741/301378960468738050/690041651397132345")[Caves of Qud mod]. Outside these stories, of course, you can just describe them with a sentence or two.
@@ -336,8 +336,8 @@ These two words are interesting because they share pretty much the same creation
 == colour words <28-02-uncommon-words-colour-words>
 
 #list((
-  more-word("kapesi", m: [brown, grey], glyphs: " "),
-  more-word("unu", m: [purple], glyphs: " "),
+  word("kapesi", m: [brown, grey], sp: " "),
+  word("unu", m: [purple], sp: " "),
 ))
 
 Toki Pona has five colour words: #strong[󱥲 walo], #strong[󱥏 pimeja], #strong[󱤫 loje], #strong[󱤒 jelo], #strong[󱤣 laso]. Two other ones, #strong[kapesi] and #strong[unu], gained popularity in 2021, but slowly declined back to obscurity since then.
@@ -351,7 +351,7 @@ Courses usually teach #strong[󱤫 loje] as 'red, reddish', which includes 'mage
 == yupekosi <28-02-uncommon-words-yupekosi>
 
 #list((
-  more-word("yupekosi", m: [to behave like George Lucas and revise your old creative works and actually make them worse], glyphs: " "),
+  word("yupekosi", m: [to behave like George Lucas and revise your old creative works and actually make them worse], sp: " "),
 ))
 
 #strong[yupekosi] is a random keysmash from a conversation in 2019. It is a joke about making new words for Toki Pona, which is similar to taking a well-rounded creative work and extending it in ways that, most of the time, will feel misplaced.
