@@ -22,7 +22,8 @@
           === #exercise_title
 
           #set par(leading: 0.65em)
-          #grid(columns: columns * (1fr,), gutter: 0.65em, ..for column in range(columns) {
+          #set text(size: 0.9em)
+          #grid(columns: columns * (1fr,), column-gutter: 1.25em, ..for column in range(columns) {
             let start = calc.min(column * items_per_column, tasks.len())
             let end = calc.min(start + items_per_column, tasks.len())
             (stack(dir: ttb, spacing: 0.65em, ..for (num, task) in tasks
