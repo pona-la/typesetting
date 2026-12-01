@@ -69,14 +69,14 @@
     // font: "TeX Gyre Heros",
     // font: "Libertinus Serif",
     // font: "Marauder* Caption",
-    weight: 550,
-    // font: "Source Serif 4",
+    weight: 700,
+    font: ("Libre Baskerville", "nasin-nanpa"),
     top-edge: "cap-height",
   )
   #show heading.where(level: 1): it => {
     set align(center)
-    set text(size: 1.2em)
-    set par(leading: 1.2em)
+    set text(size: 1.1em)
+    set par(leading: 1.1em)
     v(15mm)
     underline(
       extent: 10pt,
@@ -89,7 +89,7 @@
     // line(length: 100%)
   }
   #show heading.where(level: 2): set text(
-    size: 1em,
+    size: 0.95em,
   )
   #show heading: it => if it.level >= 2 {
     block(above: 1.5em, below: 1em, sticky: true, it)
@@ -97,7 +97,8 @@
     it
   }
 
-  #show strong: set text(weight: 350)
+  #show strong: set text(weight: 300)
+  #show emph: set text(tracking: 0.01em)
 
   // Website-style links:
   // #show link: set text(

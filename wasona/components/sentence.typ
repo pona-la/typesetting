@@ -7,7 +7,7 @@
     #box(width: 100%)[
       #set par(leading: 0.3em)
       #text(
-        size: 1.4em,
+        size: 1.3em,
         font: "nasin-nanpa",
         top-edge: "bounds",
       )[#glyphs]
