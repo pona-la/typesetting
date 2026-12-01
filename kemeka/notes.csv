@@ -4,7 +4,7 @@ jan Lakuse,cat,"To differentiate from other house pets, cats may be described by
 To differentiate from other large predatory animals, large cats may described in relation to their domestic counterparts, or with reference to their characteristics such as *tawa wawa* (energetic movement) speed, *palisa luka kipisi li ken open li ken pini* (cutting fingers can open and close) retractable claws, *ken lukin pona pi tenpo pimeja* (good vision ability of night-time) night vision, and *linja pi poka uta* (near-mouth hair) whiskers, among others."
 lipamanka,doctor,"in English, the title ""doctor"" is typically earned by someone after years of study in a medical or non-medical field, and describes a very high level of expertise. Keep in mind that conveying this level of expertise may not come automatically with any of the phrasing provided in these examples. If important, it may be necessary to explain or describe someone's background in their field, acknowledge their authority in it, and mention how other members of their field feel about them (like some who were previously doctors may have their medical license revoked, and a description of their background that omits that would be misleading in toki pona, where in English it would be implicit within ""disgraced"")"
 kala Asi,on,"The preposition ""on"" frequently occurs in phrasal verbs. Seek translations of those as a unit."
-lipamanka and kala Asi,now,"""tenpo ni"" and ""tenpo lon"" both usually describe ""now"", and the former is more frequent overall. However, ""tenpo ni"" more generally means ""at this/that time"", or where ""this/that"" could refer either to the present (especially in isolation) or to something previously mentioned, where ""tenpo lon"" may help disambiguate."
+"lipamanka, kala Asi",now,"""tenpo ni"" and ""tenpo lon"" both usually describe ""now"", and the former is more frequent overall. However, ""tenpo ni"" more generally means ""at this/that time"", or where ""this/that"" could refer either to the present (especially in isolation) or to something previously mentioned, where ""tenpo lon"" may help disambiguate."
 jan Lakuse,chess,"To differentiate from other board games, the general set-up and win condition may be described. 
 
 For example:
@@ -13,6 +13,7 @@ For example:
 - *sitelen leko wan li jo e jan wan*. One square can contain one person.
 - *jan luka luka luka wan li lon kulupu wan*. Sixteen people are in one group.
 - *jan lawa li moli la kulupu li anpa*. When the king dies, the group is defeated."
+jan Eta,come,"*kama* is sometimes defined as ""come"", but it only refers to the English sense meaning of ""to arrive"" (and nto to the alternative ""to move, to go (when the destination is toward the point of perspective)"". Many languages make this come/go distinction, but toki pona does not - tawa is used for both."
 mun Nanseki,complex,"*pona* is sometimes taught, especially in older material such as lipu pu, as meaning ""simple"" in addition to ""good"", with *ike* meaning both ""bad"" and ""complex"". As more commonly used now, *pona* and *ike* only refer specifically to goodness/badness, and only describe simplicity/complexity to the extent that those qualities are good or bad."
 "lipamanka, ijo vivi",autism,"The word ""nasa"" used to mean ""stupid,"" and in light of that it used to be offensive to use the term to describe autism. But that meaning of nasa has been redacted and disavowed by the community as a commitment to combat ableism. Because of this, it's no longer offensive to use ""nasa"" to describe autism. However, there exist speakers who believe that in an environment where most people are autistic, autism becomes the new normal and can no longer be a type of ""nasa."" Others respond by saying that autism is always ""nasa"" when compared with the societal expectations of what is ""normal.""
 
@@ -39,7 +40,9 @@ ijo vivi,sorry,"Like in other languages, minor mistakes only require brief apolo
 kala Asi,wear,"The direct object is typically one's body part or self, whereas in English the direct object is typically a clothing item."
 mun Nanseki,trans,"Not every transgender tokiponist identifies as *tonsi*, with some people using it to refer to any type of gender nonconformity while others use it for only the non-binary. When in doubt, ask the person being talked about."
 ilo Tani,left,"If it's necessary to specify the difference between left and right, it's often preferred to explain the property of a situation which makes the distinction necessary. For instance, when explaining to a child in the US that they should look *left, right, left* when crossing the street, it's preferable to explain that they should first look in the direction that cars will be coming from, then continue to alternate the direction in which they are looking. This tends to make explanations more universal—the explanation will now apply to crossing the street in other countries, where traffic may come from the other direction."
-ilo Tani,right,"When translating *right* in contrast with *left*, it's often preferred to explain the property of a situation which makes the distinction necessary. For example, when referring to using one's *right* hand, consider whether it may be more effective to translate *dominant* hand:
+ilo Tani,right,"The subject is usually the information, not the person uttering it. Thus ""you're right"" becomes ""(sona) ni li lon"", not ""sina lon"".
+
+When translating *right* in contrast with *left*, it's often preferred to explain the property of a situation which makes the distinction necessary. For example, when referring to using one's *right* hand, consider whether it may be more effective to translate *dominant* hand:
 - *o jo e ilo kepeken **luka wawa** sina.* Hold the tool in your **dominant** hand."
 ijo vivi,window,"Different computer windows may be described metonymically by their function, like using *musi* for a game window or *ilo (pali)* for a productivity tool."
 ijo vivi,hate,"Dislike is usually expressed with a *tawa*-construction, with the disliked thing as the subject. In contrast, in English the disliked thing is usually the direct object."
@@ -95,9 +98,7 @@ jan Saki,better,"Comparisons can be phrased in many ways, including, but not lim
 - ""(ijo A) li pona lili. (ijo A) li pona wawa."" → ""A is a bit good. B is very good.""
 
 See the [sona pona article](https://sona.pona.la/wiki/Comparisons) for more info."
-ijo vivi,get,"Toki Pona doesn't have a passive voice, so sentences must be rephrased in active voice before translating. If the original sentence doesn't indicate who is performing the action (the agent), one may either come up a contextually appropriate agent (like *kulupu*, 'the gang'), or insert something generic (like *ijo*, 'someone').
-
-Receiving something may be expressed using *pana* with reverse roles. For example, ""I got a gift from you"" may rather be expressed as *sina pana e ijo tawa mi*, ""you gave a gift to me."""
+ijo vivi,get,"Receiving something may be expressed using *pana* with reverse roles. For example, ""I got a gift from you"" may rather be expressed as *sina pana e ijo tawa mi*, ""you gave a gift to me."""
 ijo vivi,dangerous,"When describing something dangerous, it may be most clear to describe the potential harm and/or the situation that enables this harm."
 jan Saki,science,"Science is ultimately a kind of *sona*, but it is best to describe what you're studying within the realm of science."
 ijo vivi,ash,Descriptions including *seli* imply ash that is still hot.
@@ -107,3 +108,44 @@ ijo vivi,gonna,"Toki Pona does not grammatically indicate whether an action happ
 - Because the future is inherently uncertain, preverbs like *ken* or *wile* may show up more often when discussing future plans.
 - Sentences may include phrases like ""in three days"" or ""next year"", obviating the need for tense marking.
 - When someone is about to begin an action (immediate future), this can be expressed with *kama* preverb."
+ijo vivi,spill,"Translations like *telo li ...*, 'the liquid did ...', imply less agency on the part of the person, which might be useful for non-deliberate spilling."
+jan Eta,become,"As a preverb, *kama* is often translated as ""become"", which is indeed often a good translation: ""mi kama loje"" could be translated as ""I *became* red"". However, the word ""become"" can be misleading, because preverb *kama* can describe the beginning of states that English ""become"" cannot. In particular, English doesn't use ""become"" for starting actions. So you might ""*become* a parent"", but you ""*begin* to move"". In toki pona, *kama* can express both of these transitions. For example, ""mi kama tawa"" (I begin to move) and ""mi kama mama"" (I become a parent) are both sensible in toki pona. One way to explain this is to simply say that *kama* preverb means both ""become"" and also ""begin"". A another approach to understanding this is to note that the distinction between states of being and actions isn't one that is made in toki pona. In this approach:
+- ""ni li ilo"" means something like ""this is doing/being the state of being a tool"" (this is a tool)
+- ""ni li loje"" means something like ""this is doing/being the state of being red"" (this is red)
+- ""ni li tawa"" means something like ""this is doing/being the state of moving"" (this is moving)
+- ""ni li tawa mi"" means ""this is doing/being the state of towards me"" (this is moving towards me)
+
+In this sense, anything the subject does or is can be thought of as a state of being (""being red"", ""being a tool"", ""being in the state of movement"") and *kama* preverb refers to arriving or becoming in such a state."
+mun Nanseki,raccoon,"*kijetesantakalu* was originally coined as a joke, although some speakers use it unironically to refer to raccoons or other musteloids. Using it this way would be akin to referring to *Procyon lotor* in English."
+jan Saki,shot,"Describe the projectile being fired, for example: an arrow, a bullet, a laser."
+jan Saki,you're welcome,"Much like for [thank you], Toki Pona has no fixed expression to respond to appreciation. If desired, one may return a compliment (*sina pona kin*, ""you're cool too""), or compliment them for asking (*wile sina li pona*, ""it's great you asked"").
+
+Note that returning appreciation isn't universally expected across other languages, and as such, isn't usually expected in Toki Pona."
+jan Saki,triangle,"Much as for other musical instruments, you may want to discuss the traits of the triangle that set it apart. For example: It is shaped like a triangle; it is usually hit with a small metal rod; and it produces a somewhat harsh tinging sound."
+ijo vivi,animal,"In absence of a generic term for *all* animals, Toki Pona tends to use its more specific animal words depending on the animals that are talked about. (Compare English's use of words like *bug* and *fish*.) If a generic word becomes necessary, *soweli* is sometimes used, though some speakers reject this."
+mun Nanseki,past,"It isn't always necessary to specify whether something is in the past, present, or future. For example, *mi pali* can mean ""I work"", ""I worked"", ""I'm working"", etc. See also the note at [gonna]."
+kulupu Nesutewija,system,"In the case of plural systems, the word *kulupu* is not a universally used headnoun, and could potentially be confused with other meanings without sufficient context."
+jan Saki,inch,"There are no fixed expressions for units of distance in Toki Pona. If you need to specify that a measurement is in inches, describe what sets it apart from other units: for example, it is small, and it is commonly used in the United States."
+jan Saki,foot,"There are no fixed expressions for units of distance in Toki Pona. If you need to specify that a measurement is in feet, describe what sets it apart from other units: for example, it is larger than the inch, and it is commonly used in the United States."
+ijo vivi,or,"The word *anu* on its own merely lists two options as a statement. When such a statement is used together with a question form, it's understood to be a question about the given options."
+ijo vivi,by,"Toki Pona doesn't have a passive voice, so sentences must be rephrased in active voice before translating. If the original sentence doesn't indicate who or what is performing the action (the agent), one may either come up with a contextually appropriate agent (like *palisa*, 'a branch'), or insert something generic (like *ijo*, 'someone/something')."
+ijo vivi,folder,"*poki* may be followed by a word describing its contents. A folder of physical documents is likely to be called *poki lipu*, but other words are possible, like *poki kalama* for a digital folder of audio files."
+"ijo vivi, jan Tekinowi",aromantic,"Unlike the English word ""[love]"", *olin* in Toki Pona refers to any kind of love, not just romantic love, meaning it can describe love experienced by most aromantic people.
+
+Like with ""[autistic]"", it may be easier in Toki Pona to describe specific aspects of one's experience, and how they differ from the norm, than to search for a one-to-one translation of the label. The concise description of aromanticism offered here may not reflect the experience of everyone who identifies as aromantic."
+ijo vivi,post,"Different types of internet posts may be described with different words: *toki* for text posts, *sitelen* for posts consisting of images or videos, etc."
+,scare,
+ijo vivi,what,"Like other short subordinate clauses, sentences using ""what"" as a 'fused relative' can often be reworded to not use embedding: ""I don't know what I want"" → ""I don't know my wants"". Longer subordinate clauses will need to be split into two sentences, where one sentence uses *ni* to ""point at"" the other sentence.
+
+More info about embedding can be found at the note for ""[that]""."
+ijo vivi,that,"The word ""that"" is one of many English words used for ""embedding"", where one entire sentence is inserted into another sentence: ""I heard that &lbrack;Susie eats bugs&rbrack;"". Since embedding is not possible in Toki Pona, such sentences need to be ""split in two"" before translating: ""I heard this: Susie eats bugs"". This often involves the word *ni* (meaning ""this, that, the following""), but it isn't strictly required."
+ijo vivi,heart,"Much like *nena* meaning ""nose"", the word *pilin* on its own can be used to refer to a physical heart. This is less common than using pilin for feelings, because hearts are simply a less common conversation topic. Words like *sijelo* or *insa* in the same sentence can be used to prevent confusion."
+ijo vivi,mile,"Similar to units of time, exact units of distance are sometimes avoided in Toki Pona in place of phrasings like ""a long distance"". Where speakers use numbered distances, the unit of distance may not be named explicitly, but left implied: For example, two Americans discussing travel may implicitly understand distances to be in miles. When this shared understanding isn't present, a unit can be described like any other concept."
+ijo vivi,name,"When introducing oneself, speakers often simply use phrasings like *mi jan Ema*, ""I'm (someone called) Emma"", without a direct equivalent to the word 'name'."
+ijo vivi,door,"By metonymy, speakers may use the word *lupa* to the movable surface inside of the doorway, rather than the doorway itself. Other speakers consider this a misnomer or undue English influence, arguing that *lupa* may only refer to the doorway for consistency with its usual meaning of ""hole, passageway""."
+jan Saki,femboy,"It is generally best to describe how exactly the person chooses to present femininely, or that they identify with a masculine gender, rather than finding a one-to-one translation of this word."
+jan Saki,vegetable,"*kili* was originally defined to mean any edible part of a plant. However, some speakers use *kasi* to refer to green vegetables from the growing parts of plants (e.g. lettuce, broccoli, asparagus, bok choy)."
+ijo vivi,about to,"Phrases like *about to* might convey a sense of immediately commencing, or intending to do so, which can be translated using *kama* and *wile* as preverbs.
+When the situation makes it obvious that something is about to happen (like saying ""We're about to leave"" after having put on one's coats), it might not be necessary to repeat this information linguistically.
+See also the notes at [gonna], [will], [almost]."
+ijo vivi,tissue,"Like with other parts-of-objects words, one strategy is to simply name the organ whose tissue is being discussed, e.g. *selo* to refer to skin tissue. See also the note at [part]."

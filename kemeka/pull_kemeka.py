@@ -15,7 +15,9 @@ with open("notes.csv", "w") as file:
     file.write(response.content.decode("utf-8"))
 
 with open('definitions.csv', newline='') as csvfile:
-    raw_definitions = [row for row in csv.DictReader(csvfile)]
+    reader = csv.DictReader(csvfile)
+    fieldnames = reader.fieldnames
+    raw_definitions = list(reader)
 
     definitions = []
     for row in raw_definitions:
@@ -23,9 +25,6 @@ with open('definitions.csv', newline='') as csvfile:
             row[key] = row[key].strip()
         if row['examples'] != "":
             definitions.append(row)
-
-    # loop through the rows start to finish
-    # if the one below and above is a different word (or we're at start and below or at )
 
     for i in range(len(definitions)):
         enumeration = definitions[i]['enumeration']
@@ -35,33 +34,18 @@ with open('definitions.csv', newline='') as csvfile:
         if enumeration != "" and enumeration != "1":
             continue
         
-        # if first and below diff, set enum to empty
-        if i == 0 and definitions[i + 1]['keyword'] != definitions[i]['keyword']:
-            definitions[i]['enumeration'] = ""
-            continue
+        previous_is_same = i > 0 and definitions[i - 1]['keyword'] == keyword
+        next_is_same = i + 1 < len(definitions) and definitions[i + 1]['keyword'] == keyword
 
-        # if last and above diff, set enum to empty
-        if i == len(definitions) - 1 and definitions[i - 1]['keyword'] != definitions[i]['keyword']:
-            definitions[i]['enumeration'] = ""
-            continue
-
-        # if one above is diff:
-        if definitions[i - 1]['keyword'] != definitions[i]['keyword']:
-            # - if one below is diff, set enum to empty
-            if definitions[i + 1]['keyword'] != definitions[i]['keyword']:
-                definitions[i]['enumeration'] = ""
-            # - if one below is same: set enum to one
-            else:
-                definitions[i]['enumeration'] = "1"
-        # if one above is same: set enum to one above + 1
+        if not previous_is_same:
+            definitions[i]['enumeration'] = "1" if next_is_same else ""
         else:
             definitions[i]['enumeration'] = str(int(re.sub("[^0-9]", "", definitions[i - 1]['enumeration'])) + 1)
     
     with open("parsed.csv", "w") as output_file:
-        fieldnames = [i for i in definitions[0].keys()]
         writer = csv.DictWriter(output_file, fieldnames=fieldnames)
+        writer.writeheader()
 
         for row in definitions:
             writer.writerow(row)
-
 
