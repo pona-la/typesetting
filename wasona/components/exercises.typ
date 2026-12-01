@@ -26,14 +26,14 @@
           answers.push(task.l2)
           answers = answers.sorted()
 
-          [
+          [#block(breakable: false)[
             #numbering("1.", q) *#task.l1*\
             #grid(columns: (1fr, 1fr, 1fr, 1fr), column-gutter: 10pt, ..answers
                 .enumerate(start: 1)
                 .map(((i, answer)) => [
                   #sp(answer) #answer
                 ]))
-          ]
+          ]]
         }
       } else {
         for (q, task) in exercise.tasks.enumerate(start: 1) {
