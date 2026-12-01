@@ -16,19 +16,25 @@
 
         let columns = 2
         if exercise.type == "vocab" { columns = 4 }
+        let tasks = exercise.at("tasks")
+        let items_per_column = calc.ceil(tasks.len() / columns)
         [
           === #exercise_title
 
           #set par(leading: 0.65em)
-          #grid(columns: columns * (1fr,), gutter: 0.65em, ..for (num, task) in exercise
-              .at("tasks")
-              .enumerate(start: 1) {
-              let answer = task.at("l2")
-              if exercise.type == "vocab" {
-                ([#num. #sp(answer) #answer],)
-              } else {
-                ([#num. #answer],)
-              }
+          #grid(columns: columns * (1fr,), gutter: 0.65em, ..for column in range(columns) {
+            let start = calc.min(column * items_per_column, tasks.len())
+            let end = calc.min(start + items_per_column, tasks.len())
+            (stack(dir: ttb, spacing: 0.65em, ..for (num, task) in tasks
+                .slice(start, end)
+                .enumerate(start: start + 1) {
+                let answer = task.at("l2")
+                if exercise.type == "vocab" {
+                  ([#num. #sp(answer) #answer],)
+                } else {
+                  ([#num. #answer],)
+                }
+              }),)
             })
 
 
