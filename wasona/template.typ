@@ -55,12 +55,12 @@
   )
   #set par(
     // first-line-indent: (amount: 1em, all: true),
-    spacing: 1.8em,
+    spacing: 2em,
     // justify: true,
     leading: 1em,
   )
   #set std.list(indent: 1em, marker: (
-    box(height: 0.65em, align(horizon, move(dy: 0.15em, text(size: 1.5em)[•]))),
+    box(height: 0.5em, align(horizon, move(dy: 0.15em, text(size: 1.2em)[•]))),
     [‣],
     [–],
   ))
@@ -86,8 +86,11 @@
     // it.body
     // line(length: 100%)
   }
+  #show heading.where(level: 2): set text(
+    size: 1em,
+  )
   #show heading: it => if it.level >= 2 {
-    block(below: 0.9em, sticky: true, it)
+    block(above: 1.5em, below: 1em, sticky: true, it)
   } else {
     it
   }
