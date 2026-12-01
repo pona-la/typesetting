@@ -8,7 +8,12 @@
     radius.insert("bottom-left", 0em)
   }
 
-  #align(alignment)[#box(fill: bubble_color, outset: 0.35em, radius: radius)[
+  #align(alignment)[#box(
+    // fill: bubble_color,
+    stroke: (paint: luma(85), thickness: 0.5pt),
+    outset: 0.4em,
+    radius: radius,
+  )[
     #content
   ]]
 ]
