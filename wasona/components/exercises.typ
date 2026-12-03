@@ -3,7 +3,7 @@
 // For different types of exercises
 // Todo add sentence
 #let exercise_titles = ("vocab": "Vocab", "revise": "Review")
-#let exercise_prompts = ("vocab": "Which of these means...", "revise": "Translate the sentence")
+#let exercise_prompts = ("vocab": "Which of these means...", "revise": "Translate the phrases and sentences")
 
 // Render end-of-chapter exercises
 #let exercises(id) = {
