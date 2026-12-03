@@ -6,7 +6,7 @@
 // #pagebreak(to: "even")
 #include "en/basics-1/00-introduction.typ"
 #pagebreak()
-#include "en/contents.typ"
+#include "components/contents.typ"
 #pagebreak()
 #include "en/basics-1/02-writing.typ"
 #pagebreak()
@@ -93,5 +93,4 @@
 #pagebreak()
 #include "en/more/28-02-uncommon-words.typ"
 #pagebreak()
-
-#include "en/solutions.typ"
+#include "components/solutions.typ"
