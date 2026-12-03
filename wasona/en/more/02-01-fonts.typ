@@ -2,7 +2,7 @@
 
 #show: template
 
-= Q: how can I type sitelen pona?
+= Q: how can I type sitelen pona? <fonts>
 
 #emph[sitelen pona] is really cool! But it is not yet in Unicode. Most fonts only care about characters that Unicode defines. This means that fonts on your device probably don't know anything about sitelen pona.
 

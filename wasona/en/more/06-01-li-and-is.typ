@@ -2,7 +2,7 @@
 
 #show: template
 
-= Q: does 'li' mean 'is'?
+= Q: does 'li' mean 'is'? <li-and-is>
 
 When learning a second language, it's natural to try to find analogues between the words you already know and the words you learn. English learners often look at Toki Pona and think '󱤧 li' and 'is' are the same:
 

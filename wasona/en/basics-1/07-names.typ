@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 7: names
+= lesson 7: names <names>
 
 Pointing at things is nice, but sometimes it\'s nice to be more specific.
 Introducing: names! A revolutionary technology that allows you to talk about
@@ -75,6 +75,5 @@ Let\'s practice using the new words and names in sentences:
 #exercises("07")
 
 == See also
-- #link("/en/make-a-name/")[Q: what\'s my name in Toki Pona?]
-- #link("/en/simpler-cartouches/")[Q: in sitelen pona, names look long. How can
-    I make them shorter?]
+- #chapter-link("make-a-name")
+- #chapter-link("simpler-cartouches")

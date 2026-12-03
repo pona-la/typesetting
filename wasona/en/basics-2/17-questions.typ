@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 17: questions
+= lesson 17: questions <questions>
 
 Questions usually come in two flavours:
 
@@ -97,6 +97,6 @@ possible reply first, and then replace the answer in that reply with #strong[ó±¥
 ))
 
 == See also
-+ #link("/en/doing/")[Q: how do you say 'to do'?]
++ #chapter-link("doing")
 
 #exercises("17")

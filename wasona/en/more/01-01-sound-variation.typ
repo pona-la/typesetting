@@ -2,7 +2,7 @@
 
 #show: template
 
-= Q: does Toki Pona pronunciation vary among different speakers?
+= Q: does Toki Pona pronunciation vary among different speakers? <sound-variation>
 
 #strong[tl;dr]: There is some variation, but it's fairly small. If you're just casually learning, just mimic the audio you find throughout the #link("https://wasona.com/en/01/")[beginners course]!
 

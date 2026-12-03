@@ -2,7 +2,7 @@
 
 #show: template
 
-= Q: isn't 'jan li toki Inli' a bit strange?
+= Q: isn't 'jan li toki Inli' a bit strange? <named-verbs>
 
 You may have noticed sentences like:
 

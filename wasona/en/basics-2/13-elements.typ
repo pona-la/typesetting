@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 13: elements
+= lesson 13: elements <elements>
 
 Okay, for this lesson, let's take a break from grammar and instead get
 philosophical!

@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 9: activities
+= lesson 9: activities <activities>
 
 Let\'s learn some more words for things you can do!
 
@@ -71,4 +71,4 @@ Let\'s try to use preverbs in sentences:
 #exercises("09")
 
 == See also
-- #link("/en/more-preverbs/")[Q: are there any more preverbs?]
+- #chapter-link("more-preverbs")

@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 11: home
+= lesson 11: home <home>
 
 There's a lot of stuff in our homes:
 

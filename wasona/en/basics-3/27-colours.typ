@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 27: colours
+= lesson 27: colours <colours>
 
 Let's talk colours!
 

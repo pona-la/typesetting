@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 21: nature
+= lesson 21: nature <nature>
 
 We already know most of the words for animal and plant stuff --- let's learn the
 remaining ones!

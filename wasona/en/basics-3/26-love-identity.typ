@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 26: love and identity
+= lesson 26: love and identity <love-identity>
 
 You've already seen that #strong[󱤧󱥔󱥩󱤴 ... li pona tawa mi] is a common way to
 say '#emph[i like ...]'. And, of course, we can say #strong[󱥔󱤼 pona mute] to

@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 24: body
+= lesson 24: body <body>
 
 We already know the words for #emph[eyes], #emph[heart], #emph[face], and
 #emph[back], so let's learn the remaining parts of the body!

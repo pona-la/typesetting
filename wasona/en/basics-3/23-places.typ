@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 23: places
+= lesson 23: places <places>
 
 In the previous lesson, we looked at #strong[󱥍 pi]. As you saw, there are many
 phrases with two very reasonable meanings, depending on if they have #strong[󱥍

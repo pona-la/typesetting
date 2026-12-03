@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 8: prepositions
+= lesson 8: prepositions <prepositions>
 
 Now that we know some countries, let\'s talk about travel! But how do you say
 \"go to\" and \"come from\"? For that, we will need some verbs:
@@ -70,6 +70,5 @@ Let\'s practice with these sentences:
 #exercises("08")
 
 == See also
-- #link("/en/languages-countries/")[Q: do I have to memorise language and
-    country names?]
-- #link("/en/named-verbs/")[Q: isn\'t \'jan li toki Inli\' a bit strange?]
+- #chapter-link("languages-countries")
+- #chapter-link("named-verbs")

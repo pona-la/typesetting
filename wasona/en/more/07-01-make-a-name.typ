@@ -2,7 +2,7 @@
 
 #show: template
 
-= Q: what's my name in Toki Pona?
+= Q: what's my name in Toki Pona? <make-a-name>
 
 Two disclaimers:
 

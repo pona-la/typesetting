@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 20: time
+= lesson 20: time <time>
 
 Let's talk about time! You may have noticed I translate the sentences
 inconsistently: sometimes they talk about the present, sometimes the past,

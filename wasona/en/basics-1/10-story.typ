@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 10: intermission 1
+= lesson 10: intermission 1 <story>
 
 Nouns, verbs, adjectives, pronouns, prepositions, preverbs -- you have learned a lot by now! Let's slow down. As you know, language learning often focuses on drilling sentence after sentence. But getting good isn't just about repetitive bits of practice. It's also about listening, and reading, and talking to people.
 

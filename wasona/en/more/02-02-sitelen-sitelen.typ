@@ -2,7 +2,7 @@
 
 #show: template
 
-= Q: what's the third most popular writing system for Toki Pona?
+= Q: what's the third most popular writing system for Toki Pona? <sitelen-sitelen>
 
 Toki Pona has been using Latin characters since 2001, and sitelen pona since 2014.
 But there is another writing system — #strong[sitelen sitelen], also known as #strong[sitelen suwi]. It was created in 2009 by Jonathan Gabel. This is what it looks like:

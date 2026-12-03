@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 28: moo!
+= lesson 28: moo! <moo>
 
 Just one more important word to learn, before we get to the silly part!
 
@@ -89,7 +89,7 @@ and you know enough by now to think of a suitable replacement in common words
 wild.
 
 == See also
-+ #link("/en/uncommon-words/")[Q: what other, uncommon words might I encounter?]
++ #chapter-link("uncommon-words")
 + #link("https://tokipona.org/madame_lang")[what is Sonja Lang up to these
     days?]
 + #link("https://www.youtube.com/watch?v=zh-kLJI43xw")[funny video: animal

@@ -2,7 +2,7 @@
 
 #show: template
 
-= Q: how do I talk about large numbers?
+= Q: how do I talk about large numbers? <large-numbers>
 
 The funny thing about large numbers is you need them less often than you think.
 

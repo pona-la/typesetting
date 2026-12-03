@@ -2,7 +2,7 @@
 
 #show: template
 
-= Q: in sitelen pona, names look long. How can I make them shorter?
+= Q: in sitelen pona, names look long. How can I make them shorter? <simpler-cartouches>
 
 #emph[sitelen pona] names can be quite long:
 

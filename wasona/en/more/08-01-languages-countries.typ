@@ -2,7 +2,7 @@
 
 #show: template
 
-= Q: do I have to memorise language and country names?
+= Q: do I have to memorise language and country names? <languages-countries>
 
 (For convenience, let's only use the Latin alphabet here. The #link("https://wasona.com/en/07/")[lesson on names] shows everything you need for #emph[sitelen pona]!)
 

@@ -2,7 +2,7 @@
 
 #show: template
 
-= Q: what other Toki Pona courses are there?
+= Q: what other Toki Pona courses are there? <other-courses>
 
 Learning resources for Toki Pona are abundant. You can certainly learn Toki Pona using some of those instead! I'd like to share the ones I think are good, what I particularly like about them, and what I've tried to improve upon.
 

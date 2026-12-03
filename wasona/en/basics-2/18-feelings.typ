@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 18: feelings
+= lesson 18: feelings <feelings>
 
 Let's learn how to be more expressive in Toki Pona!
 

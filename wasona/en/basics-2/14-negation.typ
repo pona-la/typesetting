@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 14: negation
+= lesson 14: negation <negation>
 
 We've just learned how to ask someone to do something. But how do we ask someone
 #emph[not] to do something? It's time to learn about negation, using #strong[󱤂

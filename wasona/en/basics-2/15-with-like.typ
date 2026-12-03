@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 15: with and like
+= lesson 15: with and like <with-like>
 
 In lesson 8, we learned three prepositions: #strong[󱥩 tawa], #strong[󱤬 lon],
 #strong[󱥧 tan], which are all about location and direction. Toki Pona actually

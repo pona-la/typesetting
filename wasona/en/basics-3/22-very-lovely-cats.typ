@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 22: very lovely cats
+= lesson 22: very lovely cats <very-lovely-cats>
 
 We've recently learned #strong[󱤼 mute], which is a very useful word!
 

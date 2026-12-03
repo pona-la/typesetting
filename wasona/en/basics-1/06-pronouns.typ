@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 6: pronouns
+= lesson 6: pronouns <pronouns>
 
 You're probably tired of long sentences and parts-of-speech shenanigans. Let's
 take it down a notch, by pointing at things:
@@ -65,4 +65,4 @@ the subject. This is because sentences starting with #strong[󱤴 mi] or #strong
 #exercises("06")
 
 == See also
-+ #link("/en/li-and-is/")[Q: does 'li' mean 'is'?]
++ #chapter-link("li-and-is")

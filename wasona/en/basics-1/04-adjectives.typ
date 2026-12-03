@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 4: adjectives
+= lesson 4: adjectives <adjectives>
 
 Now you know some nouns (things) and verbs (actions). Time to add adjectives
 (descriptions)! Let's memorise a few of them:

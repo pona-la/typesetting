@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 2: two writing systems
+= lesson 2: two writing systems <writing>
 
 You've already seen how Toki Pona uses the Latin alphabet, which we call _sitelen Lasina_. But many of us also use our own unique script called _sitelen pona_, meaning _good writing_. It is a logography: every word in Toki Pona gets its own little character. It's a lot of fun to use, and also helps you memorise words!
 
@@ -36,5 +36,5 @@ Here are some things to notice here:
 - 󱥠󱥔 _sitelen pona_ is very intuitive! The glyph for "love" is hearts. The glyph for "conflict" is swords. The glyph for "make worse" is a frown.
 
 == See also
-- #link("/en/fonts/")[Q: how can I type sitelen pona?]
-- #link("/en/sitelen-sitelen/")[Q: what's the third most popular writing system for Toki Pona?]
+- #chapter-link("fonts")
+- #chapter-link("sitelen-sitelen")

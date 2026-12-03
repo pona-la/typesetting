@@ -2,7 +2,7 @@
 
 #show: template
 
-= Q: what other, uncommon words might I encounter?
+= Q: what other, uncommon words might I encounter? <uncommon-words>
 
 This course teaches #strong[129 words]. These words are used by #emph[at least 60%] of Toki Pona speakers. #strong[120] of them were used in #strong[󱤪󱥕 lipu pu] — #emph['Toki Pona: The Language of Good'] by Sonja Lang, which came out in 2014. A few more words became common in community speech. You can think of these words as #emph[core] or #emph[common] vocabulary, which lets you talk about anything.
 

@@ -2,7 +2,7 @@
 
 #show: template
 
-= introduction
+= introduction <introduction>
 
 == What is Toki Pona?
 
@@ -39,7 +39,7 @@ from #link("https://www.youtube.com/watch?v=rr3ufODuIts")[love] to #link(
 
 == What is Wasona?
 
-There are #link("/en/other-courses/")[many ways] to learn the language. In this
+There are #link(<other-courses>)[many ways] to learn the language. In this
 course, we've put together \~30 short lessons. You slowly learn new words and
 grammar. After each lesson, you get to practice vocabulary with a little
 interactive game. After every \~10 lessons, we get to "zoom out" and see how

@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 16: society
+= lesson 16: society <society>
 
 We live in a society! Let's learn some words that are useful for navigating a
 society:

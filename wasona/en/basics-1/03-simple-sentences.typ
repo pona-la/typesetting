@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 3: simple sentences
+= lesson 3: simple sentences <simple-sentences>
 
 Now that you know how to read Toki Pona, it's time to learn words and sentences!
 Here are some words for things:

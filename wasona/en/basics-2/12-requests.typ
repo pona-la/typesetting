@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 12: requests
+= lesson 12: requests <requests>
 
 In Toki Pona, a sentence with #strong[󱤧 li] is a statement of fact. But
 sometimes instead of making statements of fact, we want to make requests.

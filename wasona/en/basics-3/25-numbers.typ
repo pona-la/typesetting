@@ -2,7 +2,7 @@
 
 #show: template
 
-= lesson 25: numbers
+= lesson 25: numbers <numbers>
 
 == Cardinal numbers
 
@@ -62,6 +62,6 @@ numbers, just use #strong[󱤽 nanpa] + a number:
 (By the way, #strong[󱤽 nanpa] is special! It doesn't need #strong[󱥍 pi].)
 
 == See also
-+ #link("/en/large-numbers/")[Q: how do I talk about large numbers?]
++ #chapter-link("large-numbers")
 
 #exercises("25")

@@ -2,7 +2,7 @@
 
 #show: template
 
-= Q: how do you say 'to do'?
+= Q: how do you say 'to do'? <doing>
 
 In English, a lot of conversations begin with #emph['What are you doing?']. #emph['To do'] is a stand-in for any action:
 
