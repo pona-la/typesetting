@@ -31,4 +31,4 @@ the hands touch.
   sentence("palisa luka mi li suli. palisa noka mi li lili.", m: "My fingers are larger than my toes."),
 ))
 
-#exercises("24")
+#exercises("en", "24")

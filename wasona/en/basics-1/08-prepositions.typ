@@ -67,7 +67,7 @@ Let\'s practice with these sentences:
   sentence("jan li toki Tosi lon ma Tosi.", m: "People speak German in Germany."),
 ))
 
-#exercises("08")
+#exercises("en", "08")
 
 == See also
 - #link("/en/languages-countries/")[Q: do I have to memorise language and

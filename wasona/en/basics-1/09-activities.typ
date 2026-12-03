@@ -68,7 +68,7 @@ Let\'s try to use preverbs in sentences:
   sentence("toki ona li awen nasa tawa mi.", m: "His speech is still strange to me."),
 ))
 
-#exercises("09")
+#exercises("en", "09")
 
 == See also
 - #link("/en/more-preverbs/")[Q: are there any more preverbs?]
