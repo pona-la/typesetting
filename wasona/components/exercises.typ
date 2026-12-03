@@ -6,7 +6,8 @@
 #let exercise_prompts = ("vocab": "Which of these means...", "revise": "Translate the phrases and sentences")
 
 // Render end-of-chapter exercises
-#let exercises(lang, id) = {
+#let exercises(id) = context {
+  let lang = text.lang
   let exercise_data = yaml("../" + lang + "/exercises.yaml").at(id).at("exercises")
 
   for (n, exercise) in exercise_data.enumerate(start: 1) {

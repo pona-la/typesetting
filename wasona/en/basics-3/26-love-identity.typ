@@ -66,4 +66,4 @@ problem, we use a new particle in between:
 + #link("https://www.tamz.in/toki_mi/there-is-no-gender-in-toki-pona/")[A deeper
     discussion on gender and Toki Pona, by wan Tansin]
 
-#exercises("en", "26")
+#exercises("26")

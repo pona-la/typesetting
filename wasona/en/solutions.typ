@@ -4,4 +4,4 @@
 
 = solutions
 
-#solutions("en")
+#solutions()

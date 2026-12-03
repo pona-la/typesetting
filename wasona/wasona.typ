@@ -1,6 +1,7 @@
 #import "template.typ": template
 
 #show: template
+#set text(lang: "en")
 
 // #pagebreak(to: "even")
 #include "en/basics-1/00-introduction.typ"

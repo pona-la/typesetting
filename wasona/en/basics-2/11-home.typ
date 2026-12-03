@@ -45,4 +45,4 @@ How can we talk about it all in general?
   sentence("mi wile toki e ijo kasi.", m: "I would like to talk about something related to plants."),
 ))
 
-#exercises("en", "11")
+#exercises("11")

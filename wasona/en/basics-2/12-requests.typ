@@ -37,4 +37,4 @@ We can use those separately:
   sentence("o pini e lupa tomo!", m: "Please close the door!"),
 ))
 
-#exercises("en", "12")
+#exercises("12")

@@ -84,4 +84,4 @@ Sometimes you can make very similar sentences, except one has a verb like
 I establish a territory. (verb)"),
 ))
 
-#exercises("en", "15")
+#exercises("15")

@@ -72,7 +72,7 @@ Let\'s practice using the new words and names in sentences:
   sentence("jan Ema li sona pona e ma Tosi.", m: "Emma knows Germany well."),
 ))
 
-#exercises("en", "07")
+#exercises("07")
 
 == See also
 - #link("/en/make-a-name/")[Q: what\'s my name in Toki Pona?]

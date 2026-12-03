@@ -96,4 +96,4 @@ be!
 + ✅ o pana e suwi!
 + ✅ tomo lipu li lon seme?
 
-#exercises("en", "18")
+#exercises("18")

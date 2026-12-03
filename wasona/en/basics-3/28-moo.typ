@@ -95,4 +95,4 @@ wild.
 + #link("https://www.youtube.com/watch?v=zh-kLJI43xw")[funny video: animal
     sounds are all #strong[󱤹 mu]]
 
-#exercises("en", "28")
+#exercises("28")

@@ -49,4 +49,4 @@ now let's just look at #strong[󱤧 li]:
   sentence("jan li alasa e kala, li seli e ona, li moku e ona.", m: "The person hunts fish, cooks them, eats them."),
 ))
 
-#exercises("en", "21")
+#exercises("21")

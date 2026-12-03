@@ -1,7 +1,8 @@
 #import "sp.typ": sp
 #import "exercises.typ": exercise_titles
 
-#let solutions(lang) = {
+#let solutions() = context {
+  let lang = text.lang
   let exercises = yaml("../" + lang + "/exercises.yaml")
 
   for chapter_key in exercises.keys() {

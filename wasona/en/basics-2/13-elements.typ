@@ -57,4 +57,4 @@ Let's learn to use these words in phrases and sentences:
   sentence("o kama sona e kon toki!", m: "Learn the meaning of the speech!"),
 ))
 
-#exercises("en", "13")
+#exercises("13")

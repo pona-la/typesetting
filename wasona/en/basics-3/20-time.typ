@@ -58,4 +58,4 @@ becomes the result: #emph['then ...'].
   sentence("suno li pini la, mi lape.", m: "When the sun sets, I sleep."),
 ))
 
-#exercises("en", "20")
+#exercises("20")

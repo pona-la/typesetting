@@ -48,4 +48,4 @@ pretty clear!
 learn about why they are required, but to do that, we first need to learn more
 about parts of speech!)
 
-#exercises("en", "03")
+#exercises("03")
