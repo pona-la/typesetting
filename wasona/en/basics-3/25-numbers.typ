@@ -62,6 +62,6 @@ numbers, just use #strong[󱤽 nanpa] + a number:
 (By the way, #strong[󱤽 nanpa] is special! It doesn't need #strong[󱥍 pi].)
 
 == See also
-+ #chapter-link("large-numbers")
+- #chapter-link("large-numbers")
 
 #exercises("25")

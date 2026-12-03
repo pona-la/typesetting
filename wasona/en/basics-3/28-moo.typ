@@ -89,10 +89,10 @@ and you know enough by now to think of a suitable replacement in common words
 wild.
 
 == See also
-+ #chapter-link("uncommon-words")
-+ #link("https://tokipona.org/madame_lang")[what is Sonja Lang up to these
+- #chapter-link("uncommon-words")
+- #link("https://tokipona.org/madame_lang")[what is Sonja Lang up to these
     days?]
-+ #link("https://www.youtube.com/watch?v=zh-kLJI43xw")[funny video: animal
+- #link("https://www.youtube.com/watch?v=zh-kLJI43xw")[funny video: animal
     sounds are all #strong[󱤹 mu]]
 
 #exercises("28")

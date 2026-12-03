@@ -65,4 +65,4 @@ the subject. This is because sentences starting with #strong[󱤴 mi] or #strong
 #exercises("06")
 
 == See also
-+ #chapter-link("li-and-is")
+- #chapter-link("li-and-is")

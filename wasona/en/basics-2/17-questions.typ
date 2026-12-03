@@ -97,6 +97,6 @@ possible reply first, and then replace the answer in that reply with #strong[ó±¥
 ))
 
 == See also
-+ #chapter-link("doing")
+- #chapter-link("doing")
 
 #exercises("17")
