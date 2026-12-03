@@ -61,7 +61,7 @@
     leading: 0.7em,
   )
   #set std.list(indent: 1em, marker: (
-    box(height: 0.5em, align(horizon, move(dy: 0.15em, text(size: 1.2em)[•]))),
+    box(height: 0.5em, align(horizon, move(dy: 0em, text(size: 1.3em)[•]))),
     [‣],
     [–],
   ))
