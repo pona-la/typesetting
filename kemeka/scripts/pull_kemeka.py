@@ -1,20 +1,23 @@
 import requests
 import csv
 import re
+from pathlib import Path
+
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
 # Script that pulls data from Kemeka's github repo, and makes minor adjustments to the definitions.csv file
 
-with open("definitions.csv", "w") as file:
+with open(DATA_DIR / "definitions.csv", "w") as file:
     url = "https://raw.githubusercontent.com/pona-la/kemeka.pona.la/refs/heads/main/data/definitions.csv"
     response = requests.get(url)
     file.write(response.content.decode("utf-8"))
     
-with open("notes.csv", "w") as file:
+with open(DATA_DIR / "notes.csv", "w") as file:
     url = "https://raw.githubusercontent.com/pona-la/kemeka.pona.la/refs/heads/main/data/notes.csv"
     response = requests.get(url)
     file.write(response.content.decode("utf-8"))
 
-with open('definitions.csv', newline='') as csvfile:
+with open(DATA_DIR / 'definitions.csv', newline='') as csvfile:
     reader = csv.DictReader(csvfile)
     fieldnames = reader.fieldnames
     raw_definitions = list(reader)
@@ -42,10 +45,9 @@ with open('definitions.csv', newline='') as csvfile:
         else:
             definitions[i]['enumeration'] = str(int(re.sub("[^0-9]", "", definitions[i - 1]['enumeration'])) + 1)
     
-    with open("parsed.csv", "w") as output_file:
+    with open(DATA_DIR / "parsed.csv", "w") as output_file:
         writer = csv.DictWriter(output_file, fieldnames=fieldnames)
         writer.writeheader()
 
         for row in definitions:
             writer.writerow(row)
-
