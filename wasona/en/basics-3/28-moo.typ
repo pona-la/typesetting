@@ -61,19 +61,6 @@ It's so long! And so specific! This is because it's an April fools joke
 from 2009. But people remembered it many years later, and loved it! It has
 become a bit of a mascot.
 
-These two words also require a history note:
-
-#list((
-  word("pu", m: "(to interact with) Toki Pona: The Language of Good (2014), by Sonja Lang"),
-  word("ku", m: "(to interact with) Toki Pona Dictionary (2021), by Sonja Lang"),
-))
-
-These words refer specifically to books made by #link(
-  "https://tokipona.org/",
-)[Sonja Lang], the creator of Toki Pona. Why do they have specialised words?
-Maybe because they're funny. Maybe because people love to talk about what's in
-the books, and what's not in the books --- so these words come in handy.
-
 If you join a Toki Pona community, you will almost certainly see more words.
 When you do, think of them as #emph[cultural artefacts]. They exist not to make
 the language work --- you've seen all about how it works now! --- but rather to
@@ -90,8 +77,6 @@ wild.
 
 == See also
 - #chapter-link("uncommon-words")
-- #link("https://tokipona.org/madame_lang")[what is Sonja Lang up to these
-    days?]
 - #link("https://www.youtube.com/watch?v=zh-kLJI43xw")[funny video: animal
     sounds are all #strong[󱤹 mu]]
 
