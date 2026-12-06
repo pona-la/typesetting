@@ -21,6 +21,7 @@
 
   #block(
     breakable: false,
+    sticky: true,
     below: 0.5em,
     [#num #render-markup(eng, keywords) #interpunct #emph(render-markup(
         tok,

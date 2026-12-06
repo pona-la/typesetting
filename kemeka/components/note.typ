@@ -15,8 +15,8 @@
     inset: (
       left: 0.5em,
       right: 0.5em,
-      top: 0.4em,
-      bottom: 0.4em,
+      top: 0.2em,
+      bottom: 0.2em,
     ),
     outset: (
       left: -0.3em,

@@ -5,7 +5,7 @@
 
   grid(
     inset: 0.2em,
-    stroke: (bottom: stroke(black)),
+    // stroke: (bottom: stroke(black)),
     columns: (3fr, 1fr, 3fr),
     [
       #set align(left)
