@@ -26,7 +26,7 @@ You can also join the Discord and talk to the maintainers!
 
 ## Local development
 
-* Install Typst.
+* Install Typst, Python 3, and qpdf.
 * Run `make all`.
   * To compile just one project, use `make <dir-name>`.
   * If you don't have `make`, read the Makefile and run commands yourself.
