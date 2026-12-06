@@ -60,6 +60,8 @@
   #for word in keywords.filter(word => (
     word.matches(regex("(?i)^[^A-Za-z]*" + letter)).len() > 0
   )) [
-    #render-entry(word, definitions, notes, keywords)
+    #let word_defs = definitions.filter(def => def.keyword == word)
+    #let word_notes = notes.filter(note => note.keyword == word)
+    #render-entry(word, word_defs, word_notes, keywords)
   ]
 ]

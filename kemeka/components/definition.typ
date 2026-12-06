@@ -1,3 +1,4 @@
+#import "example.typ": render-example
 #import "markup.typ": render-markup
 
 #let interpunct-radius = 0.12em
@@ -12,9 +13,7 @@
   ),
 ))
 
-#let definition(keyword, enumeration, pos, eng, tok, examples, keywords) = [
-  #let example_list = { examples.split("\n") }
-
+#let definition(enumeration, eng, tok, examples, keywords) = [
   #let num = []
   #if enumeration != "" [
     #{ num = [*#enumeration.*] }
@@ -29,23 +28,8 @@
       ))],
   )
   #{
-    for example in example_list {
-      let example = example.split(" | ")
-      block(
-        breakable: false,
-        stroke: (left: (paint: luma(100), thickness: 1pt)),
-        inset: (
-          left: 0.5em,
-          top: -0.2em,
-          bottom: 0.15em,
-        ),
-        above: 0.4em,
-        below: 0.4em,
-        [
-          #emph(render-markup(example.at(0), keywords))\
-          #render-markup(example.at(1), keywords)
-        ],
-      )
+    for source in examples.split("\n") {
+      render-example(source, keywords)
     }
   }
 ]

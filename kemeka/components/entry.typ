@@ -1,8 +1,7 @@
 #import "definition.typ": definition
 #import "note.typ": note
 
-#let render-entry(word, definitions, notes, keywords) = block(below: 0.8em)[
-  #let word_defs = definitions.filter(def => def.keyword == word)
+#let render-entry(word, word_defs, word_notes, keywords) = block(below: 0.8em)[
   #v(0.3em, weak: true)
   #block(
     sticky: true,
@@ -25,9 +24,7 @@
       above: 0.35em,
       below: 0.35em,
       [#definition(
-        def.keyword,
         def.enumeration,
-        def.pos,
         def.eng,
         def.tok,
         def.examples,
@@ -35,7 +32,7 @@
       )],
     )
   ]
-  #for word_note in notes.filter(n => n.keyword == word) [
+  #for word_note in word_notes [
     #note(word_note.notes, keywords)
   ]
 ]
