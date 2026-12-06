@@ -1,7 +1,7 @@
 #import "definition.typ": definition
 #import "note.typ": note
 
-#let render-entry(word, word_defs, word_notes, keywords) = block(below: 0.8em)[
+#let render-entry(word, word_defs, word_notes, keywords) = block(below: 0pt)[
   #v(0.3em, weak: true)
   #block(
     sticky: true,
@@ -11,7 +11,7 @@
       #heading(level: 2, [#text(
           size: 11.5pt,
           weight: "bold",
-          // top-edge: 1.3em,
+          top-edge: "x-height",
           [#word],
         )
       ])#label(word)

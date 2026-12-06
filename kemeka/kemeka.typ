@@ -34,7 +34,8 @@
         ))),
       ),
     )
-    #for word in letter-words [
+    #for (word-index, word) in letter-words.enumerate() [
+      #if word-index > 0 { v(1.2em, weak: true) }
       #let word_defs = definitions.filter(def => def.keyword == word)
       #let word_notes = notes.filter(note => note.keyword == word)
       #render-entry(word, word_defs, word_notes, keywords)
