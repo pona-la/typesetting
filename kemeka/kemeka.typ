@@ -1,7 +1,6 @@
 // Global page and typography settings for the Kemeka typeset.
-#import "components/definition.typ": definition
+#import "components/entry.typ": render-entry
 #import "components/header.typ": wordlist-header
-#import "components/note.typ": note
 
 #set page(
   width: 5in,
@@ -13,16 +12,16 @@
 #set text(
   size: 9.5pt,
   font: "Alegreya",
-  top-edge: 0.72em,
+  top-edge: 0.85em,
 )
 
 #set par(
   justify: true,
-  justification-limits: (tracking: (min: -0.01em, max: 0.02em))
+  justification-limits: (tracking: (min: -0.01em, max: 0.01em)),
 )
 
-#show strong: set text(weight: 500)
-#show emph: set text(tracking: 0.1em)
+#show strong: set text(weight: 350)
+#show emph: set text(tracking: 0.01em)
 
 #set page(header: wordlist-header())
 
@@ -34,33 +33,31 @@
 #let notes = csv("data/notes.csv", row-type: dictionary)
 #let keywords = definitions.map(def => def.keyword).dedup()
 
-#for word in keywords [
-  #let word_defs = definitions.filter(def => def.keyword == word)
+#for index in range(26) [
+  #let letter = str.from-unicode(65 + index)
+  // #if index > 0 { pagebreak() }
   #block(
     sticky: true,
-    above: 0.3em,
-    below: 0.3em,
-    [
-      #heading(level: 2,
-        [#text(
-          size: 11.5pt,
-          weight: "bold",
-          top-edge: 1.2em,
-          [#word]
-        )
-      ])
-      #metadata((keyword: word))<entry>
-    ]
+    above: 2.2em,
+    below: 1.9em,
+    grid(
+      columns: (1fr, auto, 1fr),
+      column-gutter: 0.6em,
+      align: horizon,
+      move(dy: 0.15em, line(length: 100%, stroke: (
+        paint: luma(70),
+        thickness: 1pt,
+      ))),
+      heading(level: 1, letter),
+      move(dy: 0.15em, line(length: 100%, stroke: (
+        paint: luma(70),
+        thickness: 1pt,
+      ))),
+    ),
   )
-  #for def in word_defs [
-    #block(
-      sticky: false,
-      above: 0.35em,
-      below: 0.35em,
-      [#definition(def.keyword, def.enumeration, def.pos, def.eng, def.tok, def.examples)]
-    )
-  ]
-  #for word_note in notes.filter(n => n.keyword == word) [
-    #note(word_note.notes)
+  #for word in keywords.filter(word => (
+    word.matches(regex("(?i)^[^A-Za-z]*" + letter)).len() > 0
+  )) [
+    #render-entry(word, definitions, notes, keywords)
   ]
 ]

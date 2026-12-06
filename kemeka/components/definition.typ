@@ -1,37 +1,50 @@
-#let definition(keyword, enumeration, pos, eng, tok, examples) = [
-  #let example_list = {examples.split("\n")}
+#import "markup.typ": render-markup
+
+#let interpunct-radius = 0.12em
+#let interpunct = box(width: 0.45em, height: 0pt, baseline: 0pt, align(
+  center,
+  move(
+    dy: -0.4em,
+    circle(
+      radius: interpunct-radius,
+      fill: black,
+    ),
+  ),
+))
+
+#let definition(keyword, enumeration, pos, eng, tok, examples, keywords) = [
+  #let example_list = { examples.split("\n") }
 
   #let num = []
   #if enumeration != "" [
-    #{num = [*#enumeration.*]}
+    #{ num = [*#enumeration.*] }
   ]
 
-  #show "*": ""
-  #show regex("\\*.*\\*"): set text(style: "italic")
-  #show "**": ""
-  #show regex("\\*\\*.*\\*\\*"): set text(weight: "bold")
   #block(
     breakable: false,
-    [#num #eng #sym.circle.filled *#tok*]
+    below: 0.5em,
+    [#num #render-markup(eng, keywords) #interpunct #emph(render-markup(
+        tok,
+        keywords,
+      ))],
   )
   #{
     for example in example_list {
       let example = example.split(" | ")
       block(
         breakable: false,
-        stroke: (left: stroke(black)),
+        stroke: (left: (paint: luma(100), thickness: 1pt)),
         inset: (
-          left: 0.3em,
-          top: 0.1em,
-          bottom: 0.1em,
-          right: 0.6em
+          left: 0.5em,
+          top: -0.2em,
+          bottom: 0.15em,
         ),
-        above: 0.25em,
-        below: 0.25em,
+        above: 0.4em,
+        below: 0.4em,
         [
-          _#example.at(0)_\
-          #example.at(1)
-        ]
+          #emph(render-markup(example.at(0), keywords))\
+          #render-markup(example.at(1), keywords)
+        ],
       )
     }
   }

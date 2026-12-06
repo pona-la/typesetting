@@ -29,6 +29,9 @@ with open(DATA_DIR / 'definitions.csv', newline='') as csvfile:
         if row['examples'] != "":
             definitions.append(row)
 
+    # Keep meanings in their source order when normalized keywords compare equally.
+    definitions.sort(key=lambda row: re.sub(r"[^A-Za-z]", "", row["keyword"]).casefold())
+
     for i in range(len(definitions)):
         enumeration = definitions[i]['enumeration']
         keyword = definitions[i]['keyword']
