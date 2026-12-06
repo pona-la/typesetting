@@ -10,12 +10,19 @@
   columns: 2,
 )
 
-#set text(size: 9.5pt)
+#set text(
+  size: 9.5pt,
+  font: "Alegreya",
+  top-edge: 0.72em,
+)
 
 #set par(
   justify: true,
   justification-limits: (tracking: (min: -0.01em, max: 0.02em))
 )
+
+#show strong: set text(weight: 500)
+#show emph: set text(tracking: 0.1em)
 
 #set page(header: wordlist-header())
 
@@ -34,8 +41,14 @@
     above: 0.3em,
     below: 0.3em,
     [
-      #set text(size: 11.5pt, weight: "bold")
-      #word
+      #heading(level: 2,
+        [#text(
+          size: 11.5pt,
+          weight: "bold",
+          top-edge: 1.2em,
+          [#word]
+        )
+      ])
       #metadata((keyword: word))<entry>
     ]
   )
