@@ -5,6 +5,6 @@
   let page = counter(page).at(chapter.location()).first()
 
   link(target, [#chapter.body #h(0.5em) #box(width: 1fr, stroke: (
-    bottom: (paint: luma(70), thickness: 1pt, dash: "dotted"),
-  )) #page])
+      bottom: (paint: luma(70), thickness: 1pt, dash: "dotted"),
+    )) #page])
 }

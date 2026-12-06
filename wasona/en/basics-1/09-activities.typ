@@ -20,7 +20,10 @@ These words are pretty straightforward! Let\'s use them in sentences:
   sentence("soweli li utala e jan.", m: "The animal attacked someone."),
   sentence("sina lape lon tomo.", m: "You sleep at home."),
   sentence("nimi ona li nasa tawa mi.", m: "Her name is strange to me."),
-  sentence("jan lili li musi tan kalama.", m: "The child is having fun because of noises."),
+  sentence(
+    "jan lili li musi tan kalama.",
+    m: "The child is having fun because of noises.",
+  ),
 ))
 
 == Preverbs
@@ -63,9 +66,15 @@ Let\'s try to use preverbs in sentences:
 
 #list((
   sentence("waso lili li wile lape.", m: "The small bird wants to sleep."),
-  sentence("mi kama sona e toki pona.", m: "I learn a nice language. I learn Toki Pona."),
+  sentence(
+    "mi kama sona e toki pona.",
+    m: "I learn a nice language. I learn Toki Pona.",
+  ),
   sentence("sina alasa tawa ma Tosi.", m: "You try to go to Germany."),
-  sentence("toki ona li awen nasa tawa mi.", m: "His speech is still strange to me."),
+  sentence(
+    "toki ona li awen nasa tawa mi.",
+    m: "His speech is still strange to me.",
+  ),
 ))
 
 #exercises("09")

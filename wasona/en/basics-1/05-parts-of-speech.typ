@@ -20,8 +20,14 @@ learned, let\'s look at some examples:
   word("lukin", m: "N: eye; V: to see"),
   word("moku", m: "N: food; V: to consume, to eat"),
   word("sona", m: "N: knowledge, wisdom; V: to know; Adj: knowledgeable, wise"),
-  word("suli", m: "N: size; V: to make bigger, to emphasize; Adj: big, important"),
-  word("pona", m: "N: goodness; V: to make better, to improve; Adj: good, pleasant"),
+  word(
+    "suli",
+    m: "N: size; V: to make bigger, to emphasize; Adj: big, important",
+  ),
+  word(
+    "pona",
+    m: "N: goodness; V: to make better, to improve; Adj: good, pleasant",
+  ),
   word("waso", m: "N: bird; V: to make into a bird; Adj: of a bird, bird-like"),
 ))
 
@@ -52,7 +58,10 @@ Let\'s practice using these words as nouns, verbs, and adjectives:
 #list((
   sentence("lukin li pona e sona.", m: "Eyes improve knowledge."),
   sentence("moku li suli e pipi.", m: "Food makes the bugs grow bigger."),
-  sentence("moku li wawa e soweli lili.", m: "Food strengthens the small animal."),
+  sentence(
+    "moku li wawa e soweli lili.",
+    m: "Food strengthens the small animal.",
+  ),
 ))
 
 == Word order matters!
@@ -62,7 +71,10 @@ really matters! Notice how these two phrases mean different things:
 #list((
   word("soweli suli", m: "big animal"),
   word("suli soweli", m: "the size of an animal"),
-  sentence("soweli suli li sona e suli soweli.", m: "The big animal knows the size of an animal."),
+  sentence(
+    "soweli suli li sona e suli soweli.",
+    m: "The big animal knows the size of an animal.",
+  ),
 ))
 
 == li and e matter, too!
@@ -77,7 +89,10 @@ three very different sentences:
   word("pona waso", m: "goodness of the bird"),
   sentence("soweli sona li pona e waso.", m: "The wise animal helps the bird."),
   sentence("soweli li sona pona e waso.", m: "The animal knows the bird well."),
-  sentence("soweli li sona e pona waso.", m: "The animal knows how good the bird is."),
+  sentence(
+    "soweli li sona e pona waso.",
+    m: "The animal knows how good the bird is.",
+  ),
 ))
 
 If you are ever confused about how to read or write a sentence, start by asking:

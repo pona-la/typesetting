@@ -16,113 +16,128 @@ After you're done listening, try to read the text aloud. See if you can follow t
 
 #pagebreak()
 
-#grid(columns: (auto, auto), column-gutter: 2em, [
-=== sitelen pona
-󱥢󱤧󱤬󱤰󱤗\
-󱥂󱥆󱤧󱥢󱦐󱤶󱥱󱤶󱥱󱦑\
-󱥢󱦐󱤶󱥱󱤶󱥱󱦑󱤧󱤢󱥔\
-󱤗󱤧󱤈󱤉󱤢󱥆
+#grid(
+  columns: (auto, auto),
+  column-gutter: 2em,
+  [
+    === sitelen pona
+    󱥢󱤧󱤬󱤰󱤗\
+    󱥂󱥆󱤧󱥢󱦐󱤶󱥱󱤶󱥱󱦑\
+    󱥢󱦐󱤶󱥱󱤶󱥱󱦑󱤧󱤢󱥔\
+    󱤗󱤧󱤈󱤉󱤢󱥆
 
-󱤕󱤾󱥣󱤧󱤖\
-󱤢󱤧󱥶󱥧󱥢\
-󱥢󱤧󱥷󱥡󱤉󱤕
-],[
-=== sitelen Lasina
-soweli li lon ma kasi.\
-nimi ona li soweli Mumu.\
-soweli Mumu li lape pona.\
-kasi li awen e lape ona.
+    󱤕󱤾󱥣󱤧󱤖\
+    󱤢󱤧󱥶󱥧󱥢\
+    󱥢󱤧󱥷󱥡󱤉󱤕
+  ],
+  [
+    === sitelen Lasina
+    soweli li lon ma kasi.\
+    nimi ona li soweli Mumu.\
+    soweli Mumu li lape pona.\
+    kasi li awen e lape ona.
 
-kalama nasa suli li kama.\
-lape li weka tan soweli.\
-soweli li wile sona e kalama.
-])
-
-#hrule()
-
-#grid(columns: (auto, auto), column-gutter: 2em, [
-=== sitelen pona
-󱥴󱤨󱥦󱤧󱤖\
-󱥂󱥆󱤧󱥴󱦐󱥣󱤍󱤑󱥱󱦑\
-󱥢󱤧󱤮󱤉󱥆\
-󱥢󱤧󱤖󱥡󱤉󱥁\
-󱤕󱥵󱤧󱥧󱥴󱥁
-
-󱥴󱤧󱥷󱤶\
-󱥷󱥆󱤧󱥣\
-󱥆󱤧󱤕󱥣󱥧󱥁
-],[
-=== sitelen Lasina
-waso lili suwi li kama.\
-nimi ona li waso Siju.\
-soweli li lukin e ona.\
-soweli li kama sona e ni:\
-kalama wawa li tan waso ni.
-
-waso li wile moku.\
-wile ona li suli.\
-ona li kalama suli tan ni.
-])
+    kalama nasa suli li kama.\
+    lape li weka tan soweli.\
+    soweli li wile sona e kalama.
+  ],
+)
 
 #hrule()
 
-#grid(columns: (auto, auto), column-gutter: 2em, [
-=== sitelen pona
-󱥁󱤧󱤍󱥩󱥢󱦐󱤶󱥱󱤶󱥱󱦑\
-󱥢󱤧󱥷󱥔󱤉󱥴\
-󱥢󱤧󱥌󱤉󱥑󱥣󱥩󱥆
+#grid(
+  columns: (auto, auto),
+  column-gutter: 2em,
+  [
+    === sitelen pona
+    󱥴󱤨󱥦󱤧󱤖\
+    󱥂󱥆󱤧󱥴󱦐󱥣󱤍󱤑󱥱󱦑\
+    󱥢󱤧󱤮󱤉󱥆\
+    󱥢󱤧󱤖󱥡󱤉󱥁\
+    󱤕󱥵󱤧󱥧󱥴󱥁
 
-󱥴󱤧󱤶󱤉󱥑\
-󱥁󱤧󱥔󱥩󱥆
-],[
-=== sitelen Lasina
-ni li ike tawa soweli Mumu.\
-soweli li wile pona e waso.\
-soweli li pana e pipi suli tawa ona.
+    󱥴󱤧󱥷󱤶\
+    󱥷󱥆󱤧󱥣\
+    󱥆󱤧󱤕󱥣󱥧󱥁
+  ],
+  [
+    === sitelen Lasina
+    waso lili suwi li kama.\
+    nimi ona li waso Siju.\
+    soweli li lukin e ona.\
+    soweli li kama sona e ni:\
+    kalama wawa li tan waso ni.
 
-waso li moku e pipi.\
-ni li pona tawa ona.
-])
+    waso li wile moku.\
+    wile ona li suli.\
+    ona li kalama suli tan ni.
+  ],
+)
+
+#hrule()
+
+#grid(
+  columns: (auto, auto),
+  column-gutter: 2em,
+  [
+    === sitelen pona
+    󱥁󱤧󱤍󱥩󱥢󱦐󱤶󱥱󱤶󱥱󱦑\
+    󱥢󱤧󱥷󱥔󱤉󱥴\
+    󱥢󱤧󱥌󱤉󱥑󱥣󱥩󱥆
+
+    󱥴󱤧󱤶󱤉󱥑\
+    󱥁󱤧󱥔󱥩󱥆
+  ],
+  [
+    === sitelen Lasina
+    ni li ike tawa soweli Mumu.\
+    soweli li wile pona e waso.\
+    soweli li pana e pipi suli tawa ona.
+
+    waso li moku e pipi.\
+    ni li pona tawa ona.
+  ],
+)
 
 #pagebreak()
 
 #[
-=== Translation
-There was a deer in the forest.\
-Her name was Mumu.\
-Mumu was fast asleep.\
-Trees protected her sleep.
+  === Translation
+  There was a deer in the forest.\
+  Her name was Mumu.\
+  Mumu was fast asleep.\
+  Trees protected her sleep.
 
-There came a strange loud noise.\
-The deer woke up.\
-She wanted to find out more about the noise.
+  There came a strange loud noise.\
+  The deer woke up.\
+  She wanted to find out more about the noise.
 ]
 
 #hrule()
 
 #[
-=== Translation
-There came a cute little sparrow.\
-His name was Siju.\
-The deer looked at the sparrow.\
-She learned this:\
-the noise came from this bird.
+  === Translation
+  There came a cute little sparrow.\
+  His name was Siju.\
+  The deer looked at the sparrow.\
+  She learned this:\
+  the noise came from this bird.
 
-The sparrow was hungry.\
-He was desperate.\
-And so he cried out.
+  The sparrow was hungry.\
+  He was desperate.\
+  And so he cried out.
 ]
 
 #hrule()
 
 #[
-=== Translation
-This saddened Mumu.\
-The deer wanted to help the sparrow.\
-She fed him a large caterpillar.
+  === Translation
+  This saddened Mumu.\
+  The deer wanted to help the sparrow.\
+  She fed him a large caterpillar.
 
-The sparrow ate the bug.\
-This satisfied his hunger.
+  The sparrow ate the bug.\
+  This satisfied his hunger.
 ]
 
 #pagebreak()

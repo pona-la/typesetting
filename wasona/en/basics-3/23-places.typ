@@ -35,11 +35,17 @@ Let's use them in some sentences:
 
 #list((
   sentence("selo kasi li kiwen.", m: "The bark of a tree is hard and wooden."),
-  sentence("selo pi kasi ni li pakala.", m: "The bark of this tree is damaged."),
+  sentence(
+    "selo pi kasi ni li pakala.",
+    m: "The bark of this tree is damaged.",
+  ),
   sentence("soweli li lon insa tomo.", m: "The cat is inside the house."),
   sentence("o tawa insa pi tomo mi!", m: "Go inside my house!"),
   sentence("sinpin pi jan Ali li pona.", m: "Ali's face is nice."),
-  sentence("mani li lon anpa pi telo suli.", m: "The treasure is on the ocean floor."),
+  sentence(
+    "mani li lon anpa pi telo suli.",
+    m: "The treasure is on the ocean floor.",
+  ),
 ))
 
 Protip: since #strong[󱥍 pi] only exists for rebracketing, it will never occur

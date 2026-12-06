@@ -34,9 +34,7 @@ relationships in particular.
 The word 'non-binary' comes from recent Western culture, but an identity that is
 separate from men and women exists in many other cultures from different times,
 like Scythian #link("https://en.wikipedia.org/wiki/Enaree")[enarei], Samoan
-#link("https://en.wikipedia.org/wiki/Fa%CA%BBafafine")[fa'afafine], Thai #link(
-  "https://en.wikipedia.org/wiki/Kathoey",
-)[kathoey], and so on. #strong[󱥾 tonsi] is a word to describe any of them, it
+#link("https://en.wikipedia.org/wiki/Fa%CA%BBafafine")[fa'afafine], Thai #link("https://en.wikipedia.org/wiki/Kathoey")[kathoey], and so on. #strong[󱥾 tonsi] is a word to describe any of them, it
 doesn't imply any particular culture.
 
 Some more examples of situations where gender could be relevant:
@@ -44,7 +42,10 @@ Some more examples of situations where gender could be relevant:
 #list((
   sentence("len mi li mije.", m: "I dress masculine."),
   sentence("jan olin mi li tonsi.", m: "My partner is non-binary."),
-  sentence("mi meli e sijelo mi kepeken misikeke.", m: "I make my body more feminine with medication."),
+  sentence(
+    "mi meli e sijelo mi kepeken misikeke.",
+    m: "I make my body more feminine with medication.",
+  ),
 ))
 
 == multiple subjects
@@ -58,7 +59,10 @@ problem, we use a new particle in between:
 #list((
   word("en", m: "joins subjects"),
   sentence("mi en ona li toki.", m: "Me and her are chatting."),
-  sentence("soweli en waso li utala.", m: "The animal and the bird are fighting."),
+  sentence(
+    "soweli en waso li utala.",
+    m: "The animal and the bird are fighting.",
+  ),
   sentence("meli en mije li unpa.", m: "The woman and the man have sex."),
 ))
 

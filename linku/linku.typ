@@ -2,7 +2,12 @@
 
 #set page(height: 6in, width: 4in, margin: 10mm)
 
-#set par(leading: 0.35em, spacing: 0.75em, justify: true, justification-limits: (tracking: (min: -0.01em, max: 0.02em)))
+#set par(
+  leading: 0.35em,
+  spacing: 0.75em,
+  justify: true,
+  justification-limits: (tracking: (min: -0.01em, max: 0.02em)),
+)
 #show heading: set block(above: 0.75em, below: 0.5em)
 
 #set text(size: 9pt)
@@ -48,7 +53,7 @@
           // Best approach I found was to scale the glyphs to fit inside a bounding box
           #block(width: 4.5em, height: 4.5em)[
             #align(horizon + center)[
-            #image("sitelen_pona/" + glyph)
+              #image("sitelen_pona/" + glyph)
             ]
           ]
         ]

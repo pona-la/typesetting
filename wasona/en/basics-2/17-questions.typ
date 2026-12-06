@@ -24,17 +24,21 @@ questions. We #emph[double] the first word in the verb, and put an #strong[󱤂
   word("moku ala moku", m: "does ... eat?"),
   sentence("pipi li moku ala moku e len?", m: "Does the moth eat the cloth?"),
   word("pona ala pona", m: "is ... good?"),
-  sentence("kalama musi li pona ala pona tawa sina?", m: "Is the music good to you? (Do you like the music?)"),
+  sentence(
+    "kalama musi li pona ala pona tawa sina?",
+    m: "Is the music good to you? (Do you like the music?)",
+  ),
   word("wile ala wile", m: "does ... want to ...?"),
-  sentence("sina wile ala wile lape lon supa?", m: "Do you want to sleep in the bed?"),
+  sentence(
+    "sina wile ala wile lape lon supa?",
+    m: "Do you want to sleep in the bed?",
+  ),
   word("lon ala lon", m: "is ... at ...?"),
   sentence("ona li lon ala lon ma Mewika?", m: "Are they in the US?"),
 ))
 
 It's a little unusual to an English speaker! But you can see something similar
-in #link(
-  "https://en.wikipedia.org/wiki/A-not-A_question=A-not-AB_form_4",
-)[Mandarin].
+in #link("https://en.wikipedia.org/wiki/A-not-A_question=A-not-AB_form_4")[Mandarin].
 
 === Answer
 
@@ -76,9 +80,15 @@ space in the sentence that you want the other person to fill in with their
 information:
 
 #list((
-  sentence("waso li lon seme?", m: "Where is the bird? (lit. 'The bird is at what?')"),
+  sentence(
+    "waso li lon seme?",
+    m: "Where is the bird? (lit. 'The bird is at what?')",
+  ),
   sentence("waso li lon tomo.", m: "The bird is at home."),
-  sentence("soweli li utala e jan seme?", m: "Who did the animal attack? (lit. 'The animal attacked which person?')"),
+  sentence(
+    "soweli li utala e jan seme?",
+    m: "Who did the animal attack? (lit. 'The animal attacked which person?')",
+  ),
   sentence("soweli li utala e jan Ema.", m: "The animal attacked Emma."),
 ))
 
@@ -92,8 +102,18 @@ possible reply first, and then replace the answer in that reply with #strong[�
   seme]. Convenient!
 
 #list((
-  sentence("kiwen li ken kama ko.", m: "Rock can turn into sand.", sp: "󱤛󱤧󱤘󱤖󱤜", shown: [kiwen li ken kama #underline[ko].]),
-  sentence("kiwen li ken kama seme?", m: "What can rock turn into?", sp: "󱤛󱤧󱤘󱤖󱥙", shown: [kiwen li ken kama #underline[seme]?]),
+  sentence(
+    "kiwen li ken kama ko.",
+    m: "Rock can turn into sand.",
+    sp: "󱤛󱤧󱤘󱤖󱤜",
+    shown: [kiwen li ken kama #underline[ko].],
+  ),
+  sentence(
+    "kiwen li ken kama seme?",
+    m: "What can rock turn into?",
+    sp: "󱤛󱤧󱤘󱤖󱥙",
+    shown: [kiwen li ken kama #underline[seme]?],
+  ),
 ))
 
 == See also

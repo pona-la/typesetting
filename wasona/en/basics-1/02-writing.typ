@@ -10,22 +10,28 @@ Let's take a look at a short poem and compare _sitelen Lasina_ and _sitelen pona
 
 // Option 1: just unpack the tabs by hand
 
-#grid(columns: (auto, auto, auto), column-gutter: 1em, [
-=== sitelen pona
-󱥞󱥅󱤉󱥱\
-󱥨󱥞󱥡󱤂\
-󱥱󱤧󱤍󱤉󱥞
-],[
-=== sitelen Lasina
-sina olin e utala.\
-taso sina sona ala:\
-utala li ike e sina.
-],[
-=== Translation
-You love conflict.\
-But you don't understand\
-that conflict makes you worse.
-])
+#grid(
+  columns: (auto, auto, auto),
+  column-gutter: 1em,
+  [
+    === sitelen pona
+    󱥞󱥅󱤉󱥱\
+    󱥨󱥞󱥡󱤂\
+    󱥱󱤧󱤍󱤉󱥞
+  ],
+  [
+    === sitelen Lasina
+    sina olin e utala.\
+    taso sina sona ala:\
+    utala li ike e sina.
+  ],
+  [
+    === Translation
+    You love conflict.\
+    But you don't understand\
+    that conflict makes you worse.
+  ],
+)
 
 (from #link("https://utala.pona.la/toki-musi-lili/#utala")[utala] by jan Ateneja, 2020)
 

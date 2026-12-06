@@ -3,12 +3,17 @@
 // For different types of exercises
 // Todo add sentence
 #let exercise_titles = ("vocab": "Vocab", "revise": "Review")
-#let exercise_prompts = ("vocab": "Which of these means...", "revise": "Translate the phrases and sentences")
+#let exercise_prompts = (
+  "vocab": "Which of these means...",
+  "revise": "Translate the phrases and sentences",
+)
 
 // Render end-of-chapter exercises
 #let exercises(id) = context {
   let lang = text.lang
-  let exercise_data = yaml("../" + lang + "/exercises.yaml").at(id).at("exercises")
+  let exercise_data = yaml("../" + lang + "/exercises.yaml")
+    .at(id)
+    .at("exercises")
 
   for (n, exercise) in exercise_data.enumerate(start: 1) {
     // perhaps replace this with a numbering function?

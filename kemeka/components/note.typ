@@ -23,7 +23,7 @@
       right: -0.3em,
     ),
     [
-      #set text(size: 8pt, top-edge: 0.7em,)
+      #set text(size: 8pt, top-edge: 0.7em)
       #render-markup(notes, keywords)
     ],
   )

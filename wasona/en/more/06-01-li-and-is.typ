@@ -7,7 +7,12 @@
 When learning a second language, it's natural to try to find analogues between the words you already know and the words you learn. English learners often look at Toki Pona and think '󱤧 li' and 'is' are the same:
 
 #list((
-  sentence("waso li pona.", m: [The bird #strong[is] good.], sp: [󱥴#strong[󱤧]󱥔], shown: [waso #strong[li] pona.]),
+  sentence(
+    "waso li pona.",
+    m: [The bird #strong[is] good.],
+    sp: [󱥴#strong[󱤧]󱥔],
+    shown: [waso #strong[li] pona.],
+  ),
 ))
 
 Unfortunately, this is incorrect! They are different words, and they exist for different purposes. Let's talk about why 'is' and 'li' exist.
@@ -52,10 +57,22 @@ The opposite of #strong[󱤧 li] is #strong[󱥄 o] — instead of a #emph[state
 Nope! "#emph[Is this a verb or a noun/adjective?]" and "#emph[Is this a statement or a command?]" are two questions that exist #emph[independent] of one another! Let's take a closer look at these four sentences:
 
 #list((
-  word("jan li moku.", m: [The person eats.#linebreak() Statement → 󱤧 li. Verb → no 'to be'.]),
-  word("jan li pona.", m: [The person is good.#linebreak() Statement → 󱤧 li. Adjective → needs 'to be'.]),
-  word("jan o moku!", m: [Person, eat!#linebreak() Command → 󱥄 o. Verb → no 'to be'.]),
-  word("jan o pona!", m: [Person, be good!#linebreak() Command → 󱥄 o. Adjective → needs 'to be'.]),
+  word(
+    "jan li moku.",
+    m: [The person eats.#linebreak() Statement → 󱤧 li. Verb → no 'to be'.],
+  ),
+  word(
+    "jan li pona.",
+    m: [The person is good.#linebreak() Statement → 󱤧 li. Adjective → needs 'to be'.],
+  ),
+  word(
+    "jan o moku!",
+    m: [Person, eat!#linebreak() Command → 󱥄 o. Verb → no 'to be'.],
+  ),
+  word(
+    "jan o pona!",
+    m: [Person, be good!#linebreak() Command → 󱥄 o. Adjective → needs 'to be'.],
+  ),
 ))
 
 Now you know that a sentence can have 'li' and no 'to be', and it can have 'to be' and no 'li'. So, there is no relation between the two!

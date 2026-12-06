@@ -63,9 +63,15 @@ Let's look at some examples:
 
 #list((
   sentence("sona mi li sama.", m: "My knowledge is similar."),
-  sentence("toki sina li lon.", m: "Your speech is real.
-(What you're saying is true.)"),
-  sentence("mi wile lukin e sitelen tawa.", m: "I want to watch a moving picture. (a video, a film)"),
+  sentence(
+    "toki sina li lon.",
+    m: "Your speech is real.
+(What you're saying is true.)",
+  ),
+  sentence(
+    "mi wile lukin e sitelen tawa.",
+    m: "I want to watch a moving picture. (a video, a film)",
+  ),
   sentence("mi sona ala e tan.", m: "I don't know the reason."),
 ))
 
@@ -80,8 +86,11 @@ Sometimes you can make very similar sentences, except one has a verb like
   sentence("jan li tawa tomo.", m: "Someone goes to the house. (preposition)"),
   sentence("jan li tawa e tomo.", m: "Someone moves the house. (verb)"),
   sentence("mi lon ma.", m: "I'm on land. (preposition)"),
-  sentence("mi lon e ma.", m: "I summon land into reality.
-I establish a territory. (verb)"),
+  sentence(
+    "mi lon e ma.",
+    m: "I summon land into reality.
+I establish a territory. (verb)",
+  ),
 ))
 
 #exercises("15")

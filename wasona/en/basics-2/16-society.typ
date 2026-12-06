@@ -21,11 +21,20 @@ Let's use the new words in sentences:
 #list((
   sentence("nasin mute li lon.", m: "There are many traditions."),
   sentence("jan li pali lon kulupu.", m: "People work in teams."),
-  sentence("len pona li wile e mani mute.", m: "Good clothes require a lot of money.
-Good clothes are expensive."),
-  sentence("jan mute li moli tan utala suli.", m: "Many people died because of the war."),
+  sentence(
+    "len pona li wile e mani mute.",
+    m: "Good clothes require a lot of money.
+Good clothes are expensive.",
+  ),
+  sentence(
+    "jan mute li moli tan utala suli.",
+    m: "Many people died because of the war.",
+  ),
   sentence("mi wile esun e soweli mi.", m: "I would like to sell my cow."),
-  sentence("mi wile ala esun e soweli sina.", m: "I don't want to buy your cow."),
+  sentence(
+    "mi wile ala esun e soweli sina.",
+    m: "I don't want to buy your cow.",
+  ),
 ))
 
 Here is something fun you might notice: #strong[󱤋 esun] generally means 'to
@@ -40,9 +49,15 @@ pronouns #strong[󱤴 mi], #strong[󱥞 sina], #strong[󱥆 ona] all that often,
 
 #list((
   word("mi mute", m: "we, many of us"),
-  sentence("kulupu pali li jo e mi mute.", m: "The labour union includes a lot of us."),
+  sentence(
+    "kulupu pali li jo e mi mute.",
+    m: "The labour union includes a lot of us.",
+  ),
   word("sina mute", m: "you lot, you guys, y'all"),
-  sentence("ona li ken sitelen e sina mute.", m: "They can take a picture of you guys."),
+  sentence(
+    "ona li ken sitelen e sina mute.",
+    m: "They can take a picture of you guys.",
+  ),
 ))
 
 Remember the special rule that says: "when #strong[󱤴 mi] or #strong[󱥞 sina] is

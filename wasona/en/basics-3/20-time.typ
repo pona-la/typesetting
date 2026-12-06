@@ -28,8 +28,14 @@ You already know how to talk about location in #emph[space]. Location in
   word("lon tenpo kama", m: "in the coming time, in the future"),
   word("lon tenpo pini", m: "in the finished time, in the past"),
   word("lon tenpo ni", m: "during this time"),
-  sentence("soweli lili mi o kama suli lon tenpo kama!", m: "May my little cat grow big in the future!"),
-  sentence("ma Loma li ma suli lon tenpo weka.", m: "Rome was a large empire long ago."),
+  sentence(
+    "soweli lili mi o kama suli lon tenpo kama!",
+    m: "May my little cat grow big in the future!",
+  ),
+  sentence(
+    "ma Loma li ma suli lon tenpo weka.",
+    m: "Rome was a large empire long ago.",
+  ),
 ))
 
 Time often serves as a sort of "scene", a "context" for the rest of the speech.
@@ -44,7 +50,10 @@ did in this one! Toki Pona has a word that helps with that:
   word("tenpo la", m: "sometimes, ..."),
   word("tenpo pini la", m: "in the past, ..."),
   word("tenpo suno kama la", m: "the next day, ...; tomorrow, ..."),
-  sentence("sin la mi wile toki e ni:", m: "Once again, I just want to say that..."),
+  sentence(
+    "sin la mi wile toki e ni:",
+    m: "Once again, I just want to say that...",
+  ),
   sentence("mi pali e ni lon tenpo kama poka.", m: "I will work on this soon."),
 ))
 

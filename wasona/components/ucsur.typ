@@ -10,13 +10,32 @@
 }
 
 #let alphabet = (
-  m: "󱤶", n: "󱥁", p: "󱥔", t: "󱥬", k: "󱤗", s: "󱥣", w: "󱥴",
-  l: "󱤧", j: "󱤑", a: "󱤂", e: "󱤉", i: "󱤍", o: "󱥆", u: "󱥱",
+  m: "󱤶",
+  n: "󱥁",
+  p: "󱥔",
+  t: "󱥬",
+  k: "󱤗",
+  s: "󱥣",
+  w: "󱥴",
+  l: "󱤧",
+  j: "󱤑",
+  a: "󱤂",
+  e: "󱤉",
+  i: "󱤍",
+  o: "󱥆",
+  u: "󱥱",
 )
 
-#let encode-name(word) = "󱦐" + lower(word).codepoints().map(
-  letter => alphabet.at(letter, default: ""),
-).join("") + "󱦑"
+#let encode-name(word) = (
+  "󱦐"
+    + lower(word)
+      .codepoints()
+      .map(
+        letter => alphabet.at(letter, default: ""),
+      )
+      .join("")
+    + "󱦑"
+)
 
 // The website first breaks at punctuation followed by an ASCII space, then
 // strips .,!?: and looks up space-delimited words. Literal <br /> also breaks.

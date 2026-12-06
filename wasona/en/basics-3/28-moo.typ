@@ -33,7 +33,10 @@ them:
 
 #list((
   word("mu", m: "moo, meow, woof, neigh..."),
-  sentence("soweli mute! mu mu mu mu mu mu.", m: "Six cows! Moo moo moo moo moo moo."),
+  sentence(
+    "soweli mute! mu mu mu mu mu mu.",
+    m: "Six cows! Moo moo moo moo moo moo.",
+  ),
 ))
 
 People often use #strong[󱤹 mu] for silly reasons, but it has got genuine uses
@@ -43,7 +46,10 @@ is an #emph[imitation] of a sound:
 #list((
   sentence("mi kute e kalama suli.", m: "I heard a loud noise."),
   sentence("mi kute e mu suli.", m: "I heard a loud bang."),
-  sentence("ike la ilo li awen mu e mi.", m: "Unfortunately, the app keeps pinging me."),
+  sentence(
+    "ike la ilo li awen mu e mi.",
+    m: "Unfortunately, the app keeps pinging me.",
+  ),
 ))
 
 == More words?
@@ -54,7 +60,10 @@ the most efficient design. They are also about having fun. And perhaps no word
 encapsulates having fun more than this one:
 
 #list((
-  word("kijetesantakalu", m: "raccoon; raccoon-like animal, like a cacomistle, red panda, kinkajou"),
+  word(
+    "kijetesantakalu",
+    m: "raccoon; raccoon-like animal, like a cacomistle, red panda, kinkajou",
+  ),
 ))
 
 It's so long! And so specific! This is because it's an April fools joke
@@ -67,7 +76,10 @@ the language work --- you've seen all about how it works now! --- but rather to
 experiment, to have fun, to be creative, to make in-jokes.
 
 #list((
-  sentence("kijetesantakalu tonsi li lanpan ala lanpan e soko?", m: "Does the non-binary raccoon steal mushrooms?"),
+  sentence(
+    "kijetesantakalu tonsi li lanpan ala lanpan e soko?",
+    m: "Does the non-binary raccoon steal mushrooms?",
+  ),
 ))
 
 You might not know the word #strong[󱦅 lanpan], but you can see the translation,

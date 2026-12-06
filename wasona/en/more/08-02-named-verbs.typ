@@ -33,9 +33,18 @@ Yes! In fact, this style with names as adverbs is relatively recent in popularit
 
 #list((
   sentence("jan li toki lon toki Inli.", m: [The person speaks in English.]),
-  sentence("jan li toki kepeken toki Inli.", m: [The person speaks by means of English.]),
-  sentence("jan li musi lon musi Manka.", m: [The person has fun in Minecraft.]),
-  sentence("jan li musi kepeken musi Manka.", m: [The person has fun by means of Minecraft.]),
+  sentence(
+    "jan li toki kepeken toki Inli.",
+    m: [The person speaks by means of English.],
+  ),
+  sentence(
+    "jan li musi lon musi Manka.",
+    m: [The person has fun in Minecraft.],
+  ),
+  sentence(
+    "jan li musi kepeken musi Manka.",
+    m: [The person has fun by means of Minecraft.],
+  ),
 ))
 
 == Can I say 'toki e toki ...' or 'musi e musi ...'? <08-02-named-verbs-can-i-say-toki-e-toki-or-musi-e-musi>
@@ -43,6 +52,12 @@ Yes! In fact, this style with names as adverbs is relatively recent in popularit
 This was relatively common in the past! But nowadays, the meaning might be understood a bit different from what you want:
 
 #list((
-  sentence("jan li toki e toki Inli.", m: [The person speaks about English.#linebreak() (makes sense, but in a different situation)]),
-  sentence("jan li musi e musi Manka.", m: [The person entertains Minecraft. (???)]),
+  sentence(
+    "jan li toki e toki Inli.",
+    m: [The person speaks about English.#linebreak() (makes sense, but in a different situation)],
+  ),
+  sentence(
+    "jan li musi e musi Manka.",
+    m: [The person entertains Minecraft. (???)],
+  ),
 ))

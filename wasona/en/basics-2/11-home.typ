@@ -41,8 +41,14 @@ How can we talk about it all in general?
 #list((
   word("ijo", m: "something, thing, stuff"),
   sentence("poki li jo e ijo.", m: "The box has stuff."),
-  sentence("jan li sitelen e ijo suwi.", m: "Someone is drawing something cute."),
-  sentence("mi wile toki e ijo kasi.", m: "I would like to talk about something related to plants."),
+  sentence(
+    "jan li sitelen e ijo suwi.",
+    m: "Someone is drawing something cute.",
+  ),
+  sentence(
+    "mi wile toki e ijo kasi.",
+    m: "I would like to talk about something related to plants.",
+  ),
 ))
 
 #exercises("11")

@@ -44,7 +44,10 @@ country, and a city:
 #list((
   sentence("toki Kanse", m: "language named French (from French 'français')"),
   sentence("ma Tosi", m: "land named Germany (from German 'Deutsch')"),
-  sentence("ma tomo Loma", m: "land of buildings named Rome (from Latin 'Rōma')"),
+  sentence(
+    "ma tomo Loma",
+    m: "land of buildings named Rome (from Latin 'Rōma')",
+  ),
 ))
 
 These names tell us more about how a Toki Pona name is made:

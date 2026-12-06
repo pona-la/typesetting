@@ -57,14 +57,17 @@
   container()
   pagebreak()
 
-
   // Regular full-text page
   header()
   container()
   pagebreak()
 
   // Full-page illustration
-  placed(left + top, dx: -25mm, dy: -30mm, image("../illustrations/1b.png", width: page_width, height: page_height))
+  placed(left + top, dx: -25mm, dy: -30mm, image(
+    "../illustrations/1b.png",
+    width: page_width,
+    height: page_height,
+  ))
   pagebreak()
 
   // Blank page

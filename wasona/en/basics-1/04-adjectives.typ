@@ -33,8 +33,14 @@ Let's make some sentences with descriptions:
 
 #list((
   sentence("waso li lukin e soweli suwi.", m: "The bird sees a cute animal."),
-  sentence("soweli wawa li moku e kasi suli.", m: "The strong animal eats large plants."),
-  sentence("pipi ike li moku lili e soweli.", m: "Mean bugs bite the animal a little."),
+  sentence(
+    "soweli wawa li moku e kasi suli.",
+    m: "The strong animal eats large plants.",
+  ),
+  sentence(
+    "pipi ike li moku lili e soweli.",
+    m: "Mean bugs bite the animal a little.",
+  ),
 ))
 
 If these sentences feel long and tiresome, don’t worry! We will look at some
@@ -45,7 +51,10 @@ verb, and the object:
   word("waso sona...", m: "The wise bird..."),
   word("...li sona pona...", m: "...knows well..."),
   word("...e pipi lili.", m: "...little bugs."),
-  sentence("waso sona li sona pona e pipi lili.", m: "The wise bird knows little bugs well."),
+  sentence(
+    "waso sona li sona pona e pipi lili.",
+    m: "The wise bird knows little bugs well.",
+  ),
 ))
 
 Here's something interesting: in English, adjectives only go on nouns. But in

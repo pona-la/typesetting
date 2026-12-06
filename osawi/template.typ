@@ -17,7 +17,11 @@
   #set text(font: "TeX Gyre Bonum", size: 11.5pt)
 
   // Per-character justification!
-  #set par(justify: true, justification-limits: (tracking: (min: -0.01em, max: 0.02em)), linebreaks: "optimized")
+  #set par(
+    justify: true,
+    justification-limits: (tracking: (min: -0.01em, max: 0.02em)),
+    linebreaks: "optimized",
+  )
 
   // And of course our lovely compact fiction spacing
   #set par(first-line-indent: 2.5em, spacing: 0.65em)
@@ -69,7 +73,9 @@
       columns: (1fr, 2fr, 1fr),
       [
         #align(left, [
-          #if not page_is_odd [#smallcaps[#counter(page).display(get_nanpa)]] else []
+          #if not page_is_odd [#smallcaps[#counter(page).display(
+            get_nanpa,
+          )]] else []
         ])
       ],
       [
@@ -79,7 +85,9 @@
       ],
       [
         #align(right, [
-          #if page_is_odd [#smallcaps[#counter(page).display(get_nanpa)]] else []
+          #if page_is_odd [#smallcaps[#counter(page).display(
+            get_nanpa,
+          )]] else []
         ])
       ],
     )

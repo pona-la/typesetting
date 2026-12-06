@@ -18,10 +18,16 @@ instead of #strong[󱤧 li], we use #strong[󱥄 o]:
 Let's look at a few more commands:
 
 #list((
-  sentence("jan o lukin e lipu pona!", m: "People, please read the good paper!"),
+  sentence(
+    "jan o lukin e lipu pona!",
+    m: "People, please read the good paper!",
+  ),
   sentence("soweli mi o moku pona!", m: "My cat, please eat well!"),
   sentence("jan lili sina o kama wawa!", m: "May your child become strong!"),
-  sentence("pona o tawa sina!", m: "May goodness go to you! (Blessings be upon you!)"),
+  sentence(
+    "pona o tawa sina!",
+    m: "May goodness go to you! (Blessings be upon you!)",
+  ),
 ))
 
 You might notice that some of these sentences separate quite nicely in two

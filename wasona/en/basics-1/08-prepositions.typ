@@ -39,7 +39,10 @@ direction of an action:
 #list((
   sentence("mi pana e waso tawa kasi.", m: "I put a bird onto a tree."),
   sentence("waso li awen lon kasi.", m: "The bird remains on a tree."),
-  sentence("sina weka e waso tan kasi.", m: "You remove the bird from the tree."),
+  sentence(
+    "sina weka e waso tan kasi.",
+    m: "You remove the bird from the tree.",
+  ),
 ))
 
 Secondly, what if we want to talk about location or direction...without anything
@@ -57,14 +60,26 @@ prepositions act as verbs, they mean: #strong[ó±¥© tawa] \'to go to\', #strong[ó
 Let\'s practice with these sentences:
 
 #list((
-  sentence("mi tawa ma kasi.", m: "I go to the plant land.
-(Could be a forest, a grassy field, somewhere lush.)"),
-  sentence("sona li weka tan mi.", m: "Knowledge went away from me.
-(I forgot.)"),
-  sentence("soweli suwi li pona tawa mi.", m: "Cute animals are good to me.
-(I like cute animals.)"),
+  sentence(
+    "mi tawa ma kasi.",
+    m: "I go to the plant land.
+(Could be a forest, a grassy field, somewhere lush.)",
+  ),
+  sentence(
+    "sona li weka tan mi.",
+    m: "Knowledge went away from me.
+(I forgot.)",
+  ),
+  sentence(
+    "soweli suwi li pona tawa mi.",
+    m: "Cute animals are good to me.
+(I like cute animals.)",
+  ),
   sentence("jan Nowa li toki tawa jan Ema.", m: "Noah speaks to Emma."),
-  sentence("jan li toki Tosi lon ma Tosi.", m: "People speak German in Germany."),
+  sentence(
+    "jan li toki Tosi lon ma Tosi.",
+    m: "People speak German in Germany.",
+  ),
 ))
 
 #exercises("08")

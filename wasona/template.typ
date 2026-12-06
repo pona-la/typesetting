@@ -93,7 +93,7 @@
     size: 0.95em,
   )
   #show heading: it => if it.level >= 2 {
-    set text(tracking: 0.02em);
+    set text(tracking: 0.02em)
     block(above: 1.5em, below: 1em, sticky: true, it)
   } else {
     it

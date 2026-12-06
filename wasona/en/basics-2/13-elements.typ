@@ -52,8 +52,11 @@ Let's learn to use these words in phrases and sentences:
   word("telo nasa", m: "liquid that causes drunkenness, alcohol"),
   sentence("lete li awen e moku.", m: "Coldness preserves the food."),
   sentence("seli li moku e kiwen kasi.", m: "The fire consumed the wood."),
-  sentence("telo li kama tan sewi.", m: "Water is falling from the sky.
-(It's raining.)"),
+  sentence(
+    "telo li kama tan sewi.",
+    m: "Water is falling from the sky.
+(It's raining.)",
+  ),
   sentence("o kama sona e kon toki!", m: "Learn the meaning of the speech!"),
 ))
 

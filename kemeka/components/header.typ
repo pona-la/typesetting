@@ -18,6 +18,6 @@
     [
       #set align(right)
       #entries.last(default: (value: (keyword: ""))).value.keyword
-    ]
+    ],
   )
 }

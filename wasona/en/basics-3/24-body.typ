@@ -25,10 +25,19 @@ the hands touch.
 
 #list((
   sentence("mi wile suli e linja lawa mi.", m: "I want to grow out my hair."),
-  sentence("jan lawa mi li kute e toki ike mi.", m: "My boss heard me running my mouth."),
-  sentence("ilo lukin li pana e sitelen ante.", m: "The mirror gives off an inverse image."),
+  sentence(
+    "jan lawa mi li kute e toki ike mi.",
+    m: "My boss heard me running my mouth.",
+  ),
+  sentence(
+    "ilo lukin li pana e sitelen ante.",
+    m: "The mirror gives off an inverse image.",
+  ),
   sentence("sijelo mi li wile e lape.", m: "My body requires rest."),
-  sentence("palisa luka mi li suli. palisa noka mi li lili.", m: "My fingers are larger than my toes."),
+  sentence(
+    "palisa luka mi li suli. palisa noka mi li lili.",
+    m: "My fingers are larger than my toes.",
+  ),
 ))
 
 #exercises("24")
