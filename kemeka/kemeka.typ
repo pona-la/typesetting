@@ -13,11 +13,13 @@
   size: 9.5pt,
   font: "Alegreya",
   top-edge: 0.85em,
+  costs: (runt: 300%),
 )
 
 #set par(
   justify: true,
-  justification-limits: (tracking: (min: -0.01em, max: 0.01em)),
+  linebreaks: "optimized",
+  // justification-limits: (tracking: (min: -0.01em, max: 0.01em)),
 )
 
 #show strong: set text(weight: 350)
